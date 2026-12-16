@@ -48,7 +48,7 @@ export default async function TransparenciaPage() {
   const address = settings?.address ?? clubFallbacks.address;
   const email =
     settings?.contact_email ?? process.env.CONTACT_EMAIL ?? clubFallbacks.contactEmail;
-  const whatsapp = settings?.whatsapp ?? null;
+  const whatsapp = settings?.whatsapp ?? "+55 (84) 99850-0926";
 
   const lastUpdated = latestDocumentTimestamp(documents);
 

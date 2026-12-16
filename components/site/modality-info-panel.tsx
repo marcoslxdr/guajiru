@@ -36,8 +36,10 @@ function InfoItem({ label, value }: { label: string; value: string }) {
 export function ModalityInfoPanel({ location, audience, trainingSchedule }: ModalityInfoPanelProps) {
   const items = [
     location ? { label: "Onde treinamos", value: location } : null,
-    audience ? { label: "Público-alvo", value: audience } : null,
-    trainingSchedule ? { label: "Horários", value: trainingSchedule } : null,
+    audience && !isPlaceholder(audience) ? { label: "Público-alvo", value: audience } : null,
+    trainingSchedule && !isPlaceholder(trainingSchedule)
+      ? { label: "Horários", value: trainingSchedule }
+      : null,
   ].filter((item): item is { label: string; value: string } => item !== null);
 
   if (!items.length) return null;
