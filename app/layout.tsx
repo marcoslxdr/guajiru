@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Bebas_Neue, Source_Sans_3 } from "next/font/google";
+import { PostHogAnalytics } from "@/components/posthog-analytics";
 import "./globals.css";
 
 const bebasNeue = Bebas_Neue({
@@ -62,7 +63,10 @@ export default function RootLayout({
       data-scroll-behavior="smooth"
       className={`${bebasNeue.variable} ${sourceSans.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <PostHogAnalytics />
+        {children}
+      </body>
     </html>
   );
 }
