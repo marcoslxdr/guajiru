@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
-import { getAllPosts } from "@/lib/supabase/queries";
+import { SITE_URL } from "@/lib/brand";
+import { getAllModalities, getAllPosts } from "@/lib/supabase/queries";
 
-const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://guajiru.vercel.app";
+const baseUrl = SITE_URL;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const posts = await getAllPosts();
+  const [posts, modalities] = await Promise.all([getAllPosts(), getAllModalities()]);
   const staticRoutes = [
     "",
     "/institucional",
@@ -13,11 +14,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/noticias",
     "/transparencia",
     "/contato",
+    "/modalidades",
   ];
 
   return [
     ...staticRoutes.map((route) => ({
       url: `${baseUrl}${route}`,
+      lastModified: new Date(),
+    })),
+    ...modalities.map((modality) => ({
+      url: `${baseUrl}/modalidades/${modality.slug}`,
       lastModified: new Date(),
     })),
     ...posts.map((post) => ({

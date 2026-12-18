@@ -1,6 +1,7 @@
 import { AccessibilityProvider } from "@/components/site/accessibility-provider";
 import { Footer } from "@/components/site/footer";
 import { Header } from "@/components/site/header";
+import { WhatsAppFloat } from "@/components/site/whatsapp-float";
 import { clubFallbacks } from "@/lib/fallbacks";
 import { buildSiteSearchIndex } from "@/lib/site-search";
 import {
@@ -44,6 +45,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
           {children}
         </main>
         <Footer address={settings?.address ?? clubFallbacks.address} />
+        <WhatsAppFloat />
       </div>
     </AccessibilityProvider>
   );

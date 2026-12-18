@@ -11,12 +11,12 @@ const accentClasses: Record<Modality["accent"], string> = {
 export function ModalityCard({ modality }: { modality: Modality }) {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-[0_16px_40px_-28px_rgba(26,26,26,0.2)] transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-[0_24px_48px_-24px_rgba(95,146,53,0.25)]">
-      <Link href={`/modalidades/${modality.slug}`} className="relative block aspect-[16/10] overflow-hidden">
+      <Link href={`/modalidades/${modality.slug}`} className={`relative block aspect-[16/10] overflow-hidden ${modality.heroImage.src.includes("logo") ? "bg-[linear-gradient(135deg,#1f3a1c,#5f9235_55%,#b7728a)]" : ""}`}>
         <Image
           src={modality.heroImage.src}
           alt={modality.heroImage.alt}
           fill
-          className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+          className={`${modality.heroImage.src.includes("logo") ? "object-contain p-8" : "object-cover"} transition-transform duration-500 ease-out group-hover:scale-[1.04]`}
           sizes="(max-width: 768px) 100vw, 480px"
         />
         <span

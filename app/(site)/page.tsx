@@ -96,13 +96,13 @@ export default async function HomePage() {
             <SectionHeading
               eyebrow="Esporte"
               title="Nossas modalidades"
-              description="Remo na lagoa, basquete na quadra e atletismo em pista e campo."
+              description="Remo na lagoa, basquete na quadra, atletismo em pista e campo e lutas no tatame."
             />
             <Link href="/modalidades" className="btn-outline shrink-0">
               Ver modalidades
             </Link>
           </div>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {modalities.map((modality) => (
               <ModalityCard key={modality.slug} modality={modality} />
             ))}

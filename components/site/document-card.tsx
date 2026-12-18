@@ -81,7 +81,7 @@ async function downloadFile(url: string, filename: string) {
 export function DocumentCard({ document }: { document: TransparencyDocument }) {
   const isEstatuto = document.doc_type === "estatuto";
   const [downloading, setDownloading] = useState(false);
-  const [showPreview, setShowPreview] = useState(isEstatuto);
+  const [showPreview, setShowPreview] = useState(false);
   const filename = pdfFilename(document.title);
   const meta = transparencyDocTypeMeta[document.doc_type];
   const updatedAt = documentUpdatedAt(document);

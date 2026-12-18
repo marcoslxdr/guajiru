@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/brand";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://guajiru.vercel.app";
+  const baseUrl = SITE_URL;
   return {
     rules: { userAgent: "*", allow: "/" },
     sitemap: `${baseUrl}/sitemap.xml`,

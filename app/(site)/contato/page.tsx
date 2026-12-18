@@ -20,15 +20,37 @@ export default async function ContatoPage() {
 
   return (
     <div className="mx-auto w-full max-w-6xl px-6 py-20">
-      <SectionHeading eyebrow="Contato" title="Fale com o clube" description={address} />
+      <SectionHeading as="h1" eyebrow="Contato" title="Fale com o clube" description={address} />
+
+      <div className="mb-12 grid gap-4 rounded-2xl border border-border bg-surface p-6 sm:grid-cols-3">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-wide text-secondary">WhatsApp</p>
+          <a
+            href="https://wa.me/5584998500926?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Clube%20Desportivo%20Guajiru."
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-1 block font-semibold text-primary hover:underline"
+          >
+            (84) 99850-0926
+          </a>
+        </div>
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-wide text-secondary">Endereço</p>
+          <p className="mt-1 font-semibold text-foreground">R. Ver. Carmélio Pignatário, Extremoz, RN</p>
+        </div>
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-wide text-secondary">Funcionamento</p>
+          <p className="mt-1 font-semibold text-foreground">Seg a sex, 5h às 17h30 · Sáb, 5h às 12h</p>
+        </div>
+      </div>
 
       <div className="grid gap-12 lg:grid-cols-2">
-        <section id="contato">
+        <section id="contato" className="scroll-mt-28">
           <h2 className="mb-6 font-[family-name:var(--font-bebas)] text-3xl tracking-wide">Contato geral</h2>
           <ContactForm />
         </section>
 
-        <section id="associar">
+        <section id="associar" className="scroll-mt-28">
           <h2 className="mb-6 font-[family-name:var(--font-bebas)] text-3xl tracking-wide">Quero me associar</h2>
           <AssociacaoForm modalityOptions={modalityOptions} />
         </section>

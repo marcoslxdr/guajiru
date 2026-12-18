@@ -44,14 +44,14 @@ export default async function ModalityDetailPage({ params }: PageProps) {
 
   return (
     <>
-      <section className="relative min-h-[min(52vh,520px)] overflow-hidden border-b border-border">
+      <section className={`relative min-h-[min(52vh,520px)] overflow-hidden border-b border-border ${modality.heroImage.src.includes("logo") ? "bg-[linear-gradient(120deg,#1f3a1c_30%,#5f9235_70%,#b7728a)]" : ""}`}>
         <Image
           src={modality.heroImage.src}
           alt={modality.heroImage.alt}
           fill
           priority
           sizes="100vw"
-          className="object-cover"
+          className={modality.heroImage.src.includes("logo") ? "object-contain object-right p-10 opacity-90" : "object-cover"}
         />
         <div aria-hidden className="hero-overlay absolute inset-0" />
         <div className="relative mx-auto flex min-h-[min(52vh,520px)] w-full max-w-6xl flex-col justify-end px-6 pb-12 pt-28">

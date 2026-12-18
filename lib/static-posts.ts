@@ -31,7 +31,7 @@ export const staticPosts: Post[] = [
     slug: "guajiru-conquista-42-medalhas-jiu-jitsu",
     published_at: "2026-12-18T03:09:48.000Z",
     category: "notícia",
-    cover_image_url: "/logo-colorida.png",
+    cover_image_url: null,
     status: "published",
     updated_at: "2026-12-18T03:09:48.000Z",
     body: [

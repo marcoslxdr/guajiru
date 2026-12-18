@@ -27,7 +27,7 @@ export function Footer({ address }: FooterProps) {
               </div>
             </Link>
             <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
-              Clube Desportivo Guajiru · remo, impacto social e preservação ambiental no Rio Grande do Norte.
+              Clube Desportivo Guajiru: remo, basquete, atletismo e lutas em Extremoz, Rio Grande do Norte. WhatsApp (84) 99850-0926.
             </p>
           </div>
 

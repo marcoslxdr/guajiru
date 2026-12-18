@@ -15,6 +15,7 @@ export default async function NoticiasPage() {
   return (
     <div className="mx-auto w-full max-w-6xl px-6 py-20">
       <SectionHeading
+        as="h1"
         eyebrow="Notícias"
         title="Comunicados e novidades"
         description="Acompanhe as atualizações oficiais do clube."

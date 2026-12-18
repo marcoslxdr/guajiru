@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Bebas_Neue, Source_Sans_3 } from "next/font/google";
 import { PostHogAnalytics } from "@/components/posthog-analytics";
+import { SITE_URL } from "@/lib/brand";
 import "./globals.css";
 
 const bebasNeue = Bebas_Neue({
@@ -15,15 +16,13 @@ const sourceSans = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://guajiru.vercel.app",
-  ),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Clube Desportivo Guajiru | Extremoz, RN",
     template: "%s | Clube Desportivo Guajiru",
   },
   description:
-    "Clube Desportivo Guajiru — esporte, remo e impacto social em Extremoz, Rio Grande do Norte. Fundado em 01/03/2024.",
+    "Clube Desportivo Guajiru em Extremoz, RN: remo, basquete, atletismo e lutas. Formação de atletas desde 01/03/2024. WhatsApp (84) 99850-0926.",
   keywords: [
     "Clube Desportivo Guajiru",
     "esporte Extremoz",
@@ -34,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Clube Desportivo Guajiru",
     description:
-      "Talento é genético: nós forjamos campeões. Esporte e preservação ambiental em Extremoz, RN.",
+      "Talento é genético: nós forjamos campeões. Remo, basquete, atletismo e lutas em Extremoz, RN.",
     locale: "pt_BR",
     type: "website",
     images: [

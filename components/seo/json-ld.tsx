@@ -10,9 +10,11 @@ export function SportsOrganizationJsonLd() {
       addressRegion: "RN",
       addressCountry: "BR",
     },
-    sport: "Rowing",
+    url: "https://clubeguajiru.com.br",
+    telephone: "+55 84 99850-0926",
+    sport: ["Rowing", "Basketball", "Athletics", "Brazilian jiu-jitsu"],
     description:
-      "Clube esportivo focado em remo, impacto social e preservação ambiental em Extremoz, RN.",
+      "Clube poliesportivo de Extremoz, RN, com remo, basquete, atletismo e lutas, formação de atletas e preservação ambiental.",
   };
 
   return (

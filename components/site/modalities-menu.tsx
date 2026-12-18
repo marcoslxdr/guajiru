@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 export type ModalityNavLink = {
   slug: string;
@@ -35,9 +35,33 @@ export function ModalitiesMenu({ variant, modalities, onNavigate }: ModalitiesMe
   const [expanded, setExpanded] = useState(false);
   const modalityLinks = buildModalityLinks(modalities);
 
+  const [open, setOpen] = useState(false);
+  const menuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    function onKey(event: KeyboardEvent) {
+      if (event.key === "Escape") setOpen(false);
+    }
+    function onClick(event: MouseEvent) {
+      if (menuRef.current && !menuRef.current.contains(event.target as Node)) setOpen(false);
+    }
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("mousedown", onClick);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("mousedown", onClick);
+    };
+  }, [open]);
+
   if (variant === "desktop") {
     return (
-      <div className="group relative">
+      <div
+        ref={menuRef}
+        className="group relative"
+        onMouseEnter={() => setOpen(true)}
+        onMouseLeave={() => setOpen(false)}
+      >
         <Link
           href="/modalidades"
           className={`inline-flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
@@ -46,6 +70,8 @@ export function ModalitiesMenu({ variant, modalities, onNavigate }: ModalitiesMe
               : "text-primary-foreground/85 hover:bg-primary-foreground/10 hover:text-primary-foreground"
           }`}
           aria-haspopup="menu"
+          aria-expanded={open}
+          onClick={() => setOpen(false)}
         >
           Modalidades
           <svg
@@ -64,7 +90,7 @@ export function ModalitiesMenu({ variant, modalities, onNavigate }: ModalitiesMe
 
         <div
           role="menu"
-          className="invisible absolute left-0 top-full z-50 mt-1 min-w-[12rem] origin-top scale-95 rounded-xl border border-border bg-surface p-1.5 opacity-0 shadow-lg transition-[opacity,transform,visibility] duration-150 group-hover:visible group-hover:scale-100 group-hover:opacity-100 group-focus-within:visible group-focus-within:scale-100 group-focus-within:opacity-100"
+          className={`absolute left-0 top-full z-50 mt-1 min-w-[12rem] origin-top rounded-xl border border-border bg-surface p-1.5 shadow-lg transition-[opacity,transform,visibility] duration-150 ${open ? "visible scale-100 opacity-100" : "invisible scale-95 opacity-0"}`}
         >
           {modalityLinks.map((link) => {
             const linkActive =
@@ -75,6 +101,7 @@ export function ModalitiesMenu({ variant, modalities, onNavigate }: ModalitiesMe
                 key={link.href}
                 href={link.href}
                 role="menuitem"
+                onClick={() => setOpen(false)}
                 className={`block rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
                   linkActive
                     ? "bg-primary text-primary-foreground"

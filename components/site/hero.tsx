@@ -17,7 +17,7 @@ export function Hero({ slogan, foundingDate }: HeroProps) {
         <div className="hero-readable max-w-2xl space-y-6">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <span className="inline-flex items-center rounded-full bg-accent px-3 py-1 text-xs font-bold text-foreground">
-              Remo · Basquete · Atletismo
+              Remo · Basquete · Atletismo · Lutas
             </span>
             <p className="text-sm font-semibold text-primary-foreground/90">
               Extremoz, RN · Fundado em {foundingDate}
@@ -29,15 +29,15 @@ export function Hero({ slogan, foundingDate }: HeroProps) {
           </h1>
 
           <p className="max-w-xl text-lg leading-relaxed text-primary-foreground/90 sm:text-xl">
-            Remo, basquete e atletismo com preservação ambiental: formação de atletas e cidadãos em Extremoz.
+            Remo, basquete, atletismo e lutas em Extremoz: formação de atletas e cidadãos, com preservação ambiental.
           </p>
 
           <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:items-center">
-            <Link href="/noticias" className="btn-hero-primary">
-              Ver notícias
-            </Link>
-            <Link href="/contato#associar" className="btn-hero-outline">
+            <Link href="/contato#associar" className="btn-hero-primary">
               Quero me associar
+            </Link>
+            <Link href="/noticias" className="btn-hero-outline">
+              Ver notícias
             </Link>
           </div>
         </div>

@@ -246,13 +246,7 @@ export const modalityFallbacks: Modality[] = [
       src: "/logo-colorida.png",
       alt: "Lutas do Guajiru: 42 medalhas no jiu-jítsu, 17 ouros, 13 pratas e 12 bronzes",
     },
-    gallery: [
-      {
-        src: "/logo-colorida.png",
-        alt: "Arte das Lutas do Guajiru com as 42 medalhas conquistadas",
-        caption: "42 medalhas no jiu-jítsu: 17 ouros, 13 pratas e 12 bronzes",
-      },
-    ],
+    gallery: [],
     accent: "secondary",
     keywords: ["lutas Extremoz", "jiu-jítsu Guajiru", "jiu-jítsu Extremoz RN"],
     location: null,
@@ -293,5 +287,7 @@ export const modalityFallbacks: Modality[] = [
 export const modalities = modalityFallbacks;
 
 export function getHeroSlides(): ModalityImage[] {
-  return modalityFallbacks.map((modality) => modality.heroImage);
+  return modalityFallbacks
+    .map((modality) => modality.heroImage)
+    .filter((image) => !image.src.includes("logo"));
 }
