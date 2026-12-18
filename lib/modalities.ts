@@ -232,6 +232,61 @@ export const modalityFallbacks: Modality[] = [
       },
     ],
   },
+  {
+    slug: "lutas",
+    name: "Lutas",
+    shortDescription: "Jiu-jítsu em parceria com a Família Caverna, com disciplina e preparação competitiva.",
+    description:
+      "As lutas no Clube Desportivo Guajiru nascem da parceria com a Família Caverna, liderada pelo professor Tullhão, responsável pela condução técnica da equipe de jiu-jítsu. A união entre o clube e a academia fortalece a formação dos atletas, aliando disciplina, preparação competitiva e compromisso com a evolução esportiva.",
+    introParagraphs: [
+      "Em dezembro de 2026, a equipe conquistou 42 medalhas em campeonato: 17 de ouro, 13 de prata e 12 de bronze, confirmando a força do trabalho desenvolvido pela modalidade.",
+      "O Guajiru já trabalha na preparação para a temporada 2027, com objetivos traçados nos cenários regional, nacional e internacional.",
+    ],
+    heroImage: {
+      src: "/logo-colorida.png",
+      alt: "Lutas do Guajiru: 42 medalhas no jiu-jítsu, 17 ouros, 13 pratas e 12 bronzes",
+    },
+    gallery: [
+      {
+        src: "/logo-colorida.png",
+        alt: "Arte das Lutas do Guajiru com as 42 medalhas conquistadas",
+        caption: "42 medalhas no jiu-jítsu: 17 ouros, 13 pratas e 12 bronzes",
+      },
+    ],
+    accent: "secondary",
+    keywords: ["lutas Extremoz", "jiu-jítsu Guajiru", "jiu-jítsu Extremoz RN"],
+    location: null,
+    audience: null,
+    trainingSchedule: null,
+    trainingFocus: [
+      "Fundamentos do jiu-jítsu",
+      "Disciplina e respeito no tatame",
+      "Preparação competitiva",
+      "Formação de atletas",
+    ],
+    highlights: [
+      {
+        title: "42 medalhas",
+        description:
+          "17 ouros, 13 pratas e 12 bronzes em campeonato realizado em 13 de dezembro de 2026.",
+      },
+      {
+        title: "Parceria Família Caverna",
+        description:
+          "Condução técnica do professor Tullhão, unindo o clube e a academia na formação dos atletas.",
+      },
+      {
+        title: "Temporada 2027",
+        description:
+          "Preparação com objetivos nos cenários regional, nacional e internacional.",
+      },
+      {
+        title: "Vocação poliesportiva",
+        description:
+          "As lutas reforçam o Guajiru como clube de formação em várias modalidades.",
+      },
+    ],
+  },
 ];
 
 /** @deprecated Use modalityFallbacks */

@@ -1,5 +1,6 @@
 import { clubFallbacks } from "@/lib/fallbacks";
 import { modalityFallbacks } from "@/lib/modalities";
+import { staticPosts } from "@/lib/static-posts";
 import { createSupabaseClient, hasSupabase } from "./client";
 import { mapFallbackModality, mapModalityRow } from "./modality-mapper";
 import type {
@@ -28,38 +29,36 @@ export async function getSiteSettings(): Promise<SiteSettings | null> {
   return data;
 }
 
+function mergePosts(dbPosts: Post[]): Post[] {
+  const slugs = new Set(dbPosts.map((post) => post.slug));
+  return [...dbPosts, ...staticPosts.filter((post) => !slugs.has(post.slug))].sort(
+    (a, b) => (b.published_at ?? "").localeCompare(a.published_at ?? ""),
+  );
+}
+
 export async function getLatestPosts(limit = 3): Promise<Post[]> {
-  if (!hasSupabase) return [];
-  const supabase = getClient();
-  if (!supabase) return [];
-
-  const { data } = await supabase
-    .from("posts")
-    .select("*")
-    .eq("status", "published")
-    .order("published_at", { ascending: false })
-    .limit(limit);
-
-  return data ?? [];
+  const posts = await getAllPosts();
+  return posts.slice(0, limit);
 }
 
 export async function getAllPosts(): Promise<Post[]> {
-  if (!hasSupabase) return [];
+  if (!hasSupabase) return mergePosts([]);
   const supabase = getClient();
-  if (!supabase) return [];
+  if (!supabase) return mergePosts([]);
 
   const { data } = await supabase
     .from("posts")
     .select("*")
     .eq("status", "published")
     .order("published_at", { ascending: false });
-  return data ?? [];
+  return mergePosts(data ?? []);
 }
 
 export async function getPostBySlug(slug: string): Promise<Post | null> {
-  if (!hasSupabase) return null;
+  const staticPost = staticPosts.find((post) => post.slug === slug) ?? null;
+  if (!hasSupabase) return staticPost;
   const supabase = getClient();
-  if (!supabase) return null;
+  if (!supabase) return staticPost;
 
   const { data } = await supabase
     .from("posts")
@@ -67,7 +66,7 @@ export async function getPostBySlug(slug: string): Promise<Post | null> {
     .eq("slug", slug)
     .eq("status", "published")
     .maybeSingle();
-  return data;
+  return data ?? staticPost;
 }
 
 export async function getGalleryImages(): Promise<GalleryImage[]> {
@@ -167,7 +166,12 @@ export async function getAllModalities(): Promise<Modality[]> {
     return modalityFallbacks.map(mapFallbackModality);
   }
 
-  return data.map(mapModalityRow);
+  const dbModalities = data.map(mapModalityRow);
+  const dbSlugs = new Set(dbModalities.map((modality) => modality.slug));
+  const extras = modalityFallbacks
+    .filter((modality) => !dbSlugs.has(modality.slug))
+    .map(mapFallbackModality);
+  return [...dbModalities, ...extras];
 }
 
 export async function getModalityBySlug(slug: string): Promise<Modality | null> {
