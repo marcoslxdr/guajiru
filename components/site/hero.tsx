@@ -27,7 +27,7 @@ export function Hero({ foundingDate }: { slogan?: string; foundingDate: string }
             Talento é genético.
             <span className="block text-accent">Nós forjamos campeões.</span>
           </h1>
-          <p className="rise-in rise-in-2 max-w-2xl text-lg leading-relaxed text-primary-foreground sm:text-xl">
+          <p className="rise-in rise-in-2 max-w-2xl rounded-2xl bg-foreground/45 px-5 py-4 text-xl leading-relaxed text-primary-foreground backdrop-blur-sm sm:text-2xl">
             Da lagoa ao tatame: formação de atletas e cidadãos em Extremoz, com esporte olímpico, competição nacional e respeito à natureza.
           </p>
           <div className="rise-in rise-in-3 flex flex-col gap-3 pt-1 sm:flex-row sm:items-center">

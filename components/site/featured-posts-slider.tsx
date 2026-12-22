@@ -119,7 +119,7 @@ export function FeaturedPostsSlider({ posts }: FeaturedPostsSliderProps) {
                 src={post.cover_image_url}
                 alt={post.title}
                 fill
-                className="object-cover"
+                className="object-cover object-[center_22%]"
                 sizes="(max-width: 1152px) 100vw, 1152px"
                 priority={index === 0}
               />

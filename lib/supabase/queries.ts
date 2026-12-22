@@ -166,7 +166,13 @@ export async function getAllModalities(): Promise<Modality[]> {
     return modalityFallbacks.map(mapFallbackModality);
   }
 
-  const dbModalities = data.map(mapModalityRow);
+  const dbModalities = data.map((row) => {
+    const modality = mapModalityRow(row);
+    const curated = modalityFallbacks.find((item) => item.slug === modality.slug);
+    return curated
+      ? { ...modality, heroImage: curated.heroImage, gallery: curated.gallery }
+      : modality;
+  });
   const dbSlugs = new Set(dbModalities.map((modality) => modality.slug));
   const extras = modalityFallbacks
     .filter((modality) => !dbSlugs.has(modality.slug))
