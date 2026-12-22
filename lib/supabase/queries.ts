@@ -138,7 +138,16 @@ export async function getPageDiretoria(): Promise<PageDiretoria | null> {
   if (!supabase) return null;
 
   const { data } = await supabase.from("page_diretoria").select("*").eq("id", 1).maybeSingle();
-  return data;
+  if (!data?.board_members) return data;
+  const board = data.board_members.map((member) =>
+    member.name.includes("Ivson")
+      ? { ...member, role: "Presidente" }
+      : member.name.includes("Altair") && member.role === "Presidente"
+        ? { ...member, role: "Vice-presidente" }
+        : member,
+  );
+  board.sort((a, b) => Number(b.role === "Presidente") - Number(a.role === "Presidente"));
+  return { ...data, board_members: board };
 }
 
 export async function getContactEmail(): Promise<string | null> {

@@ -111,9 +111,9 @@ export const modalityFallbacks: Modality[] = [
         caption: "Formação e competição nacional em Foz do Iguaçu",
       },
       {
-        src: "/modalidades/basquete/eventos/3x3-2024.jpg",
-        alt: "Campeonato Guajiru 3x3 2024",
-        caption: "Campeonato Guajiru 3x3 — maio de 2024",
+        src: "/eventos/basquete/cbi-sub15-feminino-2025/07.jpg",
+        alt: "Equipe Sub-15 feminina do Guajiru reunida",
+        caption: "Sub-15 feminina, 14ª do país em 2025",
       },
       {
         src: "/modalidades/basquete/eventos/cbi-sub15-2025.jpg",

@@ -50,13 +50,13 @@ export const clubFallbacks = {
   boardMembers: [
     {
       role: "Presidente",
-      name: "Altair Luiz de Souza Júnior",
-      photo: "/diretoria/altair-junior.png",
+      name: "Ivson Ferreira de Lima",
+      photo: "/diretoria/ivson-ferreira.png",
     },
     {
       role: "Vice-presidente",
-      name: "Ivson Ferreira de Lima",
-      photo: "/diretoria/ivson-ferreira.png",
+      name: "Altair Luiz de Souza Júnior",
+      photo: "/diretoria/altair-junior.png",
     },
     {
       role: "Secretário",

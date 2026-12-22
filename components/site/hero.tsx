@@ -19,7 +19,7 @@ export function Hero({ foundingDate }: { slogan?: string; foundingDate: string }
             <span className="inline-flex items-center rounded-full bg-accent px-3.5 py-1.5 text-sm font-bold text-foreground">
               Remo · Basquete · Atletismo · Lutas
             </span>
-            <p className="rounded-full bg-foreground/55 px-3.5 py-1.5 text-base font-bold text-primary-foreground backdrop-blur-sm">
+            <p className="rounded-full bg-white/90 px-3.5 py-1.5 text-base font-bold text-foreground shadow-sm backdrop-blur-sm">
               Extremoz, RN · Fundado em {foundingDate}
             </p>
           </div>
@@ -27,7 +27,7 @@ export function Hero({ foundingDate }: { slogan?: string; foundingDate: string }
             Talento é genético.
             <span className="block text-accent">Nós forjamos campeões.</span>
           </h1>
-          <p className="rise-in rise-in-2 max-w-2xl rounded-2xl bg-foreground/45 px-5 py-4 text-xl leading-relaxed text-primary-foreground backdrop-blur-sm sm:text-2xl">
+          <p className="rise-in rise-in-2 max-w-2xl rounded-2xl bg-white/90 px-5 py-4 text-xl font-medium leading-relaxed text-foreground shadow-sm backdrop-blur-sm sm:text-2xl">
             Da lagoa ao tatame: formação de atletas e cidadãos em Extremoz, com esporte olímpico, competição nacional e respeito à natureza.
           </p>
           <div className="rise-in rise-in-3 flex flex-col gap-3 pt-1 sm:flex-row sm:items-center">
@@ -37,10 +37,10 @@ export function Hero({ foundingDate }: { slogan?: string; foundingDate: string }
         </div>
         <dl className="rise-in rise-in-3 mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-primary-foreground/25 backdrop-blur-md lg:grid-cols-4">
           {proof.map((item) => (
-            <div key={item.label} className="bg-foreground/55 px-5 py-4">
+            <div key={item.label} className="bg-white/92 px-5 py-4">
               <dt className="sr-only">{item.label}</dt>
-              <dd className="font-display text-4xl leading-none text-accent">{item.value}</dd>
-              <dd className="mt-1.5 text-base font-semibold leading-snug text-primary-foreground">{item.label}</dd>
+              <dd className="font-display text-4xl leading-none text-primary">{item.value}</dd>
+              <dd className="mt-1.5 text-base font-semibold leading-snug text-foreground">{item.label}</dd>
             </div>
           ))}
         </dl>
