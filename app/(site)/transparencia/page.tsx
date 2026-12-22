@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { DocumentList } from "@/components/site/document-list";
-import { SectionHeading } from "@/components/site/section-heading";
+import { PageHero } from "@/components/site/page-hero";
 import { TransparencyContact } from "@/components/site/transparency-contact";
 import { TransparencyFaq } from "@/components/site/transparency-faq";
 import { TransparencyIntegrity } from "@/components/site/transparency-integrity";
@@ -54,11 +54,12 @@ export default async function TransparenciaPage() {
 
   return (
     <div data-reveal className="mx-auto w-full max-w-[110rem] px-5 sm:px-8 lg:px-10 py-20">
-      <SectionHeading
-        as="h1"
+      <PageHero
         eyebrow="Transparência ativa"
         title="Documentos e informações públicas"
         description="Atas, estatuto, relatórios, estrutura organizacional, vagas, remunerações e canais oficiais de comunicação."
+        imageSrc="/eventos/basquete/cbi-sub15-feminino-2025/06.jpg"
+        imageAlt="Equipe do Guajiru em competição"
       />
 
       <p className="mb-4 max-w-3xl text-base leading-relaxed text-muted-foreground">

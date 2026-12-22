@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { AssociacaoForm } from "@/components/forms/associacao-form";
 import { ContactForm } from "@/components/forms/contact-form";
-import { SectionHeading } from "@/components/site/section-heading";
+import { PageHero } from "@/components/site/page-hero";
 import { clubFallbacks } from "@/lib/fallbacks";
 import { getAllModalities, getSiteSettings } from "@/lib/supabase/queries";
 
@@ -20,9 +20,9 @@ export default async function ContatoPage() {
 
   return (
     <div data-reveal className="mx-auto w-full max-w-[110rem] px-5 sm:px-8 lg:px-10 py-20">
-      <SectionHeading as="h1" eyebrow="Contato" title="Fale com o clube" description={address} />
+      <PageHero eyebrow="Contato" title="Fale com o clube" description={`${address}. WhatsApp oficial (84) 99850-0926.`} imageSrc="/modalidades/remo/01.jpeg" imageAlt="Remo do Guajiru na lagoa de Extremoz" />
 
-      <div className="mb-12 grid gap-4 rounded-3xl border border-border bg-surface p-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mb-12 mt-10 grid gap-4 rounded-[2rem] bg-accent p-7 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="text-xs font-semibold uppercase tracking-wide text-secondary">WhatsApp</p>
           <a

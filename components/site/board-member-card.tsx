@@ -8,9 +8,9 @@ type BoardMemberCardProps = {
 
 export function BoardMemberCard({ role, name, photo }: BoardMemberCardProps) {
   return (
-    <article className="flex flex-col gap-4 border-b border-border py-6 first:pt-0 last:border-b-0 sm:border-b-0 sm:py-0">
+    <article className="flex flex-col gap-4 rounded-[2rem] border border-border bg-surface p-5">
       {photo ? (
-        <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-muted">
+        <div className="relative aspect-square w-full overflow-hidden rounded-3xl bg-muted">
           <Image
             src={photo}
             alt={name ? `Retrato de ${name}` : role}
@@ -21,8 +21,8 @@ export function BoardMemberCard({ role, name, photo }: BoardMemberCardProps) {
         </div>
       ) : null}
       <div>
-        <p className="font-display text-2xl leading-none text-secondary">{role}</p>
-        <p className="mt-2 text-base font-semibold text-foreground">{name || "A definir"}</p>
+        <p className="inline-flex w-fit rounded-full bg-accent px-3 py-1 text-sm font-bold text-foreground">{role}</p>
+        <p className="mt-2 text-xl font-bold text-foreground">{name || "A definir"}</p>
       </div>
     </article>
   );

@@ -82,21 +82,21 @@ export default async function HomePage() {
             title="O que nos move"
             description="Os princípios que guiam cada passo do nosso clube."
           />
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {clubFallbacks.values.map((value, index) => (
               <li
                 key={value.name}
-                className={`rounded-3xl border p-6 transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[0_24px_44px_-28px_rgba(95,146,53,0.45)] ${
+                className={`rounded-[2rem] p-8 transition-transform duration-300 hover:-translate-y-1 ${
                   index % 3 === 0
-                    ? "border-primary/20 bg-primary/5"
+                    ? "bg-[#12290c] text-primary-foreground"
                     : index % 3 === 1
-                      ? "border-accent/30 bg-accent/10"
-                      : "border-secondary/30 bg-surface"
+                      ? "bg-accent text-foreground"
+                      : "bg-secondary text-primary-foreground"
                 }`}
               >
-                <p aria-hidden className="font-display text-4xl leading-none text-[#1e4518]">{String(index + 1).padStart(2, "0")}</p>
-                <p className="mt-3 text-lg font-bold text-foreground">{value.name}</p>
-                <p className="mt-1 text-base leading-relaxed text-muted-foreground">{value.description}</p>
+                <p aria-hidden className="font-display text-6xl leading-none opacity-90">{String(index + 1).padStart(2, "0")}</p>
+                <p className="mt-5 font-display text-3xl leading-none">{value.name}</p>
+                <p className="mt-2 text-lg leading-relaxed opacity-90">{value.description}</p>
               </li>
             ))}
           </ul>
@@ -141,8 +141,8 @@ export default async function HomePage() {
         <ModalityCta />
       </section>
 
-      <section data-reveal className="border-y border-border bg-surface">
-        <div className="mx-auto w-full max-w-[110rem] px-5 py-20 sm:px-8 lg:px-10">
+      <section data-reveal className="bg-[#12290c]">
+        <div className="mx-auto w-full max-w-[110rem] px-5 py-20 sm:px-8 lg:px-10 [&_h2]:text-primary-foreground [&_p]:text-primary-foreground/85">
           <SectionHeading eyebrow="Perguntas frequentes" title="O Guajiru em respostas diretas" description="O essencial sobre o clube, para atletas, famílias e parceiros." />
           <div className="grid gap-4 lg:grid-cols-2">
             {[
@@ -151,9 +151,9 @@ export default async function HomePage() {
               ["Quais são os resultados recentes?", "42 medalhas no jiu-jítsu em dezembro de 2026, basquete Sub-15 feminino como 14ª melhor equipe do país no CBI 2025 e participação no Troféu Brasil de Atletismo 2025."],
               ["Como falo com o clube ou me associo?", "Pelo WhatsApp (84) 99850-0926 ou pelo formulário de associação na página de contato. A diretoria retorna com os próximos passos."],
             ].map(([q, a]) => (
-              <details key={q} className="group rounded-3xl border border-border bg-background p-6 open:shadow-[0_20px_44px_-30px_rgba(95,146,53,0.5)]">
-                <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 text-lg font-bold text-foreground marker:hidden">{q}<span aria-hidden className="flex size-9 shrink-0 items-center justify-center rounded-full bg-accent text-xl font-bold transition-transform group-open:rotate-45">+</span></summary>
-                <p className="mt-3 text-base leading-relaxed text-muted-foreground">{a}</p>
+              <details key={q} className="group rounded-3xl bg-white p-7">
+                <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 text-xl font-bold text-foreground marker:hidden">{q}<span aria-hidden className="flex size-9 shrink-0 items-center justify-center rounded-full bg-accent text-xl font-bold transition-transform group-open:rotate-45">+</span></summary>
+                <p className="mt-3 text-lg leading-relaxed text-muted-foreground">{a}</p>
               </details>
             ))}
           </div>

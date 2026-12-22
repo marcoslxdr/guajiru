@@ -26,14 +26,14 @@ export function ModalityCard({ modality }: { modality: Modality }) {
         </span>
       </Link>
 
-      <div className="flex flex-1 flex-col gap-3 p-5">
+      <div className="flex flex-1 flex-col gap-3 p-6">
         <h3 className="font-display text-3xl leading-tight">
           <Link href={`/modalidades/${modality.slug}`} className="transition-colors hover:text-primary">
             {modality.name}
           </Link>
         </h3>
         <p className="text-base leading-relaxed text-muted-foreground">{modality.shortDescription}</p>
-        <Link href={`/modalidades/${modality.slug}`} className="link-arrow mt-auto min-h-12 w-fit text-sm">
+        <Link href={`/modalidades/${modality.slug}`} className="link-arrow mt-auto min-h-12 w-fit text-base">
           Conhecer modalidade
           <span aria-hidden>→</span>
         </Link>

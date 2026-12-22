@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { BodyText } from "@/components/body-text";
+import { PageHero } from "@/components/site/page-hero";
 import { SectionHeading } from "@/components/site/section-heading";
 import { clubFallbacks } from "@/lib/fallbacks";
 import { getPageHistoria } from "@/lib/supabase/queries";
@@ -25,22 +26,24 @@ export default async function HistoriaPage() {
 
   return (
     <div data-reveal className="mx-auto w-full max-w-[110rem] px-5 sm:px-8 lg:px-10 py-20">
-      <SectionHeading
+      <PageHero
         eyebrow="História"
         title="Origem do clube"
-        description="Movimento olímpico e remo na lagoa de Extremoz."
+        description="Movimento olímpico e remo na lagoa de Extremoz, desde 1º de março de 2024."
+        imageSrc="/eventos/basquete/cbi-sub15-feminino-2025/05.jpg"
+        imageAlt="Atletas do Guajiru em competição nacional"
       />
 
-      <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr]">
+      <div className="mt-14 grid gap-12 lg:grid-cols-[1.2fr_0.8fr]">
         <BodyText text={page?.narrative ?? clubFallbacks.historyIntro} />
-        <aside className="rounded-2xl border border-border bg-muted p-6">
-          <h2 className="mb-4 font-[family-name:var(--font-bebas)] text-3xl tracking-wide">
+        <aside className="rounded-[2rem] bg-[#12290c] p-8 text-primary-foreground">
+          <h2 className="mb-5 font-display text-4xl leading-none text-accent">
             Fundadores
           </h2>
           <ul className="space-y-4">
             {founders.map((founder) => (
               <li key={founder.name}>
-                <p className="font-semibold">{founder.name}</p>
+                <p className="text-xl font-bold">{founder.name}</p>
                 {founder.bio ? (
                   <p className="text-sm text-muted-foreground">{founder.bio}</p>
                 ) : null}
@@ -56,25 +59,21 @@ export default async function HistoriaPage() {
           title="Marcos do clube"
           description="Eventos realizados e participações em ordem cronológica."
         />
-        <ol className="mt-10 space-y-0 border-l border-border pl-6">
+        <ol className="mt-10 grid gap-5 lg:grid-cols-2">
           {milestones.map((milestone) => (
-            <li key={`${milestone.date}-${milestone.title}`} className="relative pb-10 last:pb-0">
-              <span
-                aria-hidden
-                className="absolute -left-[1.9rem] top-1.5 size-3 rounded-full bg-primary"
-              />
+            <li key={`${milestone.date}-${milestone.title}`} className="rounded-[2rem] border border-border bg-surface p-7">
               <div className="flex flex-wrap items-center gap-2">
-                <time className="text-sm font-semibold text-primary">{milestone.date}</time>
+                <time className="rounded-full bg-accent px-3 py-1 text-base font-bold text-foreground">{milestone.date}</time>
                 {milestone.modality ? (
-                  <span className="rounded-full bg-muted px-2.5 py-0.5 text-xs font-semibold text-muted-foreground">
+                  <span className="rounded-full bg-secondary px-3 py-1 text-sm font-bold text-primary-foreground">
                     {modalityLabel[milestone.modality] ?? milestone.modality}
                   </span>
                 ) : null}
               </div>
-              <h3 className="mt-2 font-display text-2xl leading-tight text-foreground">
+              <h3 className="mt-4 font-display text-3xl leading-tight text-foreground">
                 {milestone.title}
               </h3>
-              <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+              <p className="mt-2 text-base leading-relaxed text-muted-foreground">
                 {milestone.summary}
               </p>
             </li>
