@@ -132,7 +132,7 @@ export default async function HomePage() {
             </Link>
           </div>
           <figure className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-[0_32px_70px_-36px_rgba(26,26,26,0.5)]">
-            <Image src="/eventos/basquete/cbi-sub15-feminino-2025/01.jpg" alt="Equipe Sub-15 feminina do Guajiru em competição nacional" fill sizes="(max-width:1024px) 100vw, 640px" className="object-cover object-[center_18%]" />
+            <Image src="/eventos/basquete/cbi-sub15-feminino-2025/05.jpg" alt="Equipe Sub-15 feminina do Guajiru em competição nacional" fill sizes="(max-width:1024px) 100vw, 640px" className="object-cover object-top" />
             <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-foreground/85 to-transparent px-6 pb-5 pt-14 text-base font-semibold text-primary-foreground">
               Basquete Sub-15 feminino: 14ª melhor equipe do país no CBI 2025
             </figcaption>
@@ -142,7 +142,7 @@ export default async function HomePage() {
       </section>
 
       <section data-reveal className="bg-[#12290c]">
-        <div className="mx-auto w-full max-w-[110rem] px-5 py-20 sm:px-8 lg:px-10 [&_h2]:text-primary-foreground [&_p]:text-primary-foreground/85">
+        <div className="mx-auto w-full max-w-[110rem] px-5 py-20 sm:px-8 lg:px-10 [&_h2]:text-primary-foreground">
           <SectionHeading eyebrow="Perguntas frequentes" title="O Guajiru em respostas diretas" description="O essencial sobre o clube, para atletas, famílias e parceiros." />
           <div className="grid gap-4 lg:grid-cols-2">
             {[
@@ -153,7 +153,7 @@ export default async function HomePage() {
             ].map(([q, a]) => (
               <details key={q} className="group rounded-3xl bg-white p-7">
                 <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 text-xl font-bold text-foreground marker:hidden">{q}<span aria-hidden className="flex size-9 shrink-0 items-center justify-center rounded-full bg-accent text-xl font-bold transition-transform group-open:rotate-45">+</span></summary>
-                <p className="mt-3 text-lg leading-relaxed text-muted-foreground">{a}</p>
+                <p className="mt-3 text-lg leading-relaxed !text-[#3d4c30]">{a}</p>
               </details>
             ))}
           </div>

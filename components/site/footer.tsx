@@ -21,7 +21,7 @@ export function Footer({ address }: { address?: string }) {
               <Image src={CLUB_LOGO.src} alt="" width={CLUB_LOGO.width} height={CLUB_LOGO.height} className="h-14 w-auto" aria-hidden />
               <span>
                 <span className="block font-display text-3xl leading-none">Clube Guajiru</span>
-                <span className="mt-1 block text-sm text-primary-foreground/75">Talento é genético: nós forjamos campeões</span>
+                <span className="mt-1 block text-base text-primary-foreground/75">Talento é genético: nós forjamos campeões</span>
               </span>
             </Link>
             <p className="max-w-sm text-base leading-relaxed text-primary-foreground/80">
@@ -29,7 +29,7 @@ export function Footer({ address }: { address?: string }) {
             </p>
             <div className="flex items-center gap-4">
               <Image src="/sfa.png" alt="Selo de Formação de Atletas CBC" width={60} height={60} className="h-14 w-auto rounded-xl bg-primary-foreground p-1" />
-              <p className="text-sm leading-snug text-primary-foreground/75">Selo de Formação<br />de Atletas CBC</p>
+              <p className="text-base leading-snug text-primary-foreground/75">Selo de Formação<br />de Atletas CBC</p>
             </div>
           </div>
           <nav aria-label="Rodapé">
@@ -59,7 +59,7 @@ export function Footer({ address }: { address?: string }) {
             </address>
           </div>
         </div>
-        <div className="mt-12 flex flex-col gap-2 border-t border-primary-foreground/15 pt-6 text-sm text-primary-foreground/70 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-12 flex flex-col gap-2 border-t border-primary-foreground/15 pt-6 text-base text-primary-foreground/70 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Clube Desportivo Guajiru · Extremoz, RN</p>
           <p>Gestão transparente e voluntária</p>
         </div>

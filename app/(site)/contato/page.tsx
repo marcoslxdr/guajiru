@@ -24,7 +24,7 @@ export default async function ContatoPage() {
 
       <div className="mb-12 mt-10 grid gap-4 rounded-[2rem] bg-accent p-7 sm:grid-cols-2 lg:grid-cols-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-secondary">WhatsApp</p>
+          <p className="text-sm font-bold uppercase tracking-wide text-secondary">WhatsApp</p>
           <a
             href="https://wa.me/5584998500926?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Clube%20Desportivo%20Guajiru."
             target="_blank"
@@ -35,16 +35,16 @@ export default async function ContatoPage() {
           </a>
         </div>
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-secondary">Endereço</p>
+          <p className="text-sm font-bold uppercase tracking-wide text-secondary">Endereço</p>
           <p className="mt-1 font-semibold text-foreground">R. Ver. Carmélio Pignatário, Extremoz, RN</p>
         </div>
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-secondary">E-mail e Instagram</p>
+          <p className="text-sm font-bold uppercase tracking-wide text-secondary">E-mail e Instagram</p>
           <a href="mailto:diretoria@clubeguajiru.org.br" className="mt-1 block font-semibold text-primary hover:underline">diretoria@clubeguajiru.org.br</a>
           <a href="https://www.instagram.com/clubedeguajiru" target="_blank" rel="noreferrer" className="font-semibold text-primary hover:underline">@clubedeguajiru</a>
         </div>
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-secondary">Funcionamento</p>
+          <p className="text-sm font-bold uppercase tracking-wide text-secondary">Funcionamento</p>
           <p className="mt-1 font-semibold text-foreground">Seg a sex, 5h às 17h30 · Sáb, 5h às 12h</p>
         </div>
       </div>

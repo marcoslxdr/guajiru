@@ -58,7 +58,7 @@ export default async function TransparenciaPage() {
         eyebrow="Transparência ativa"
         title="Documentos e informações públicas"
         description="Atas, estatuto, relatórios, estrutura organizacional, vagas, remunerações e canais oficiais de comunicação."
-        imageSrc="/eventos/basquete/cbi-sub15-feminino-2025/06.jpg"
+        imageSrc="/eventos/basquete/cbi-sub15-feminino-2025/02.jpg"
         imageAlt="Equipe do Guajiru em competição"
       />
 

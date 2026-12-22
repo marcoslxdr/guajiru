@@ -51,15 +51,15 @@ export function ContactForm() {
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" />
 
       <div>
-        <label htmlFor="contact-name" className="mb-1 block text-sm font-medium">Nome</label>
+        <label htmlFor="contact-name" className="mb-1 block text-base font-semibold">Nome</label>
         <input id="contact-name" name="name" required className="input-field" />
       </div>
       <div>
-        <label htmlFor="contact-email" className="mb-1 block text-sm font-medium">E-mail</label>
+        <label htmlFor="contact-email" className="mb-1 block text-base font-semibold">E-mail</label>
         <input id="contact-email" name="email" type="email" required className="input-field" />
       </div>
       <div>
-        <label htmlFor="contact-subject" className="mb-1 block text-sm font-medium">Assunto</label>
+        <label htmlFor="contact-subject" className="mb-1 block text-base font-semibold">Assunto</label>
         <select id="contact-subject" name="subject" required className="input-field">
           {subjects.map((subject) => (
             <option key={subject} value={subject}>{subject}</option>
@@ -67,7 +67,7 @@ export function ContactForm() {
         </select>
       </div>
       <div>
-        <label htmlFor="contact-message" className="mb-1 block text-sm font-medium">Mensagem</label>
+        <label htmlFor="contact-message" className="mb-1 block text-base font-semibold">Mensagem</label>
         <textarea id="contact-message" name="message" required rows={5} className="input-field" />
       </div>
 

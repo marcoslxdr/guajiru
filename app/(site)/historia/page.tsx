@@ -30,7 +30,7 @@ export default async function HistoriaPage() {
         eyebrow="História"
         title="Origem do clube"
         description="Movimento olímpico e remo na lagoa de Extremoz, desde 1º de março de 2024."
-        imageSrc="/eventos/basquete/cbi-sub15-feminino-2025/05.jpg"
+        imageSrc="/modalidades/atletismo/eventos/estadual-2025.jpg"
         imageAlt="Atletas do Guajiru em competição nacional"
       />
 

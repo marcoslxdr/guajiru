@@ -58,19 +58,19 @@ export function AssociacaoForm({ modalityOptions }: AssociacaoFormProps) {
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" />
 
       <div>
-        <label htmlFor="assoc-name" className="mb-1 block text-sm font-medium">Nome completo</label>
+        <label htmlFor="assoc-name" className="mb-1 block text-base font-semibold">Nome completo</label>
         <input id="assoc-name" name="name" required className="input-field" />
       </div>
       <div>
-        <label htmlFor="assoc-email" className="mb-1 block text-sm font-medium">E-mail</label>
+        <label htmlFor="assoc-email" className="mb-1 block text-base font-semibold">E-mail</label>
         <input id="assoc-email" name="email" type="email" required className="input-field" />
       </div>
       <div>
-        <label htmlFor="assoc-phone" className="mb-1 block text-sm font-medium">Telefone</label>
+        <label htmlFor="assoc-phone" className="mb-1 block text-base font-semibold">Telefone</label>
         <input id="assoc-phone" name="phone" type="tel" required className="input-field" />
       </div>
       <div>
-        <label htmlFor="assoc-modality" className="mb-1 block text-sm font-medium">Modalidade</label>
+        <label htmlFor="assoc-modality" className="mb-1 block text-base font-semibold">Modalidade</label>
         <select id="assoc-modality" name="modality" required className="input-field">
           {options.map((modality) => (
             <option key={modality} value={modality}>{modality}</option>
@@ -78,7 +78,7 @@ export function AssociacaoForm({ modalityOptions }: AssociacaoFormProps) {
         </select>
       </div>
       <div>
-        <label htmlFor="assoc-message" className="mb-1 block text-sm font-medium">Mensagem (opcional)</label>
+        <label htmlFor="assoc-message" className="mb-1 block text-base font-semibold">Mensagem (opcional)</label>
         <textarea id="assoc-message" name="message" rows={4} className="input-field" />
       </div>
 
