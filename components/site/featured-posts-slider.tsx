@@ -129,7 +129,7 @@ export function FeaturedPostsSlider({ posts }: FeaturedPostsSliderProps) {
 
             <div
               aria-hidden
-              className="absolute inset-0 bg-gradient-to-t from-foreground/92 via-foreground/45 to-foreground/10"
+              className="absolute inset-0 bg-gradient-to-t from-foreground/95 via-foreground/60 to-foreground/10"
             />
             <div
               aria-hidden
@@ -210,7 +210,7 @@ export function FeaturedPostsSlider({ posts }: FeaturedPostsSliderProps) {
           </div>
 
           <div
-            className="absolute bottom-3 left-6 flex items-center gap-2 sm:bottom-5 sm:left-8"
+            className="absolute bottom-3 right-6 flex items-center gap-2 sm:bottom-5 sm:right-8"
             role="tablist"
             aria-label="Slides de notícias"
           >

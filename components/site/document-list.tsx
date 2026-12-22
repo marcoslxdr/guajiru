@@ -83,7 +83,7 @@ export function DocumentList({ documents }: { documents: TransparencyDocument[] 
 
   return (
     <div className="space-y-10">
-      <div className="space-y-4 rounded-2xl border border-border bg-surface p-4 sm:p-5">
+      {documents.length > 3 ? (<div className="space-y-4 rounded-2xl border border-border bg-surface p-4 sm:p-5">
         <form role="search" onSubmit={(event) => event.preventDefault()} className="space-y-3">
           <label htmlFor="transparencia-busca" className="block text-sm font-semibold text-foreground">
             Buscar documentos
@@ -125,12 +125,12 @@ export function DocumentList({ documents }: { documents: TransparencyDocument[] 
           </div>
         </div>
 
-        <p className="text-xs text-muted-foreground" aria-live="polite">
+        <p className="text-sm text-muted-foreground" aria-live="polite">
           {filtered.length === documents.length
             ? `${documents.length} documento${documents.length === 1 ? "" : "s"} ${documents.length === 1 ? "disponível" : "disponíveis"}`
             : `${filtered.length} de ${documents.length} documento${documents.length === 1 ? "" : "s"}`}
         </p>
-      </div>
+      </div>) : null}
 
       {!filtered.length ? (
         <div className="rounded-2xl border border-dashed border-border bg-muted/50 p-8 text-center">

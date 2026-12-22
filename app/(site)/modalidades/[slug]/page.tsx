@@ -44,34 +44,45 @@ export default async function ModalityDetailPage({ params }: PageProps) {
 
   return (
     <>
-      <section className={`relative min-h-[min(52vh,520px)] overflow-hidden border-b border-border ${modality.heroImage.src.includes("logo") ? "bg-[linear-gradient(120deg,#1f3a1c_30%,#5f9235_70%,#b7728a)]" : ""}`}>
-        <Image
-          src={modality.heroImage.src}
-          alt={modality.heroImage.alt}
-          fill
-          priority
-          sizes="100vw"
-          className={modality.heroImage.src.includes("logo") ? "object-contain object-right p-10 opacity-90" : "object-cover"}
-        />
+      {modality.slug === "lutas" ? (
+        <section className="relative overflow-hidden border-b-4 border-accent bg-[linear-gradient(120deg,#16300f_20%,#2f5c22_62%,#8f4662)]">
+          <div className="relative mx-auto grid w-full max-w-[110rem] items-center gap-10 px-5 py-14 sm:px-8 lg:grid-cols-[1.1fr_1fr] lg:px-10 lg:py-20">
+            <div className="hero-readable space-y-5">
+              <span className="inline-flex items-center rounded-full bg-accent px-3.5 py-1.5 text-sm font-bold text-foreground">Modalidade · Jiu-jítsu</span>
+              <h1 className="font-display text-[clamp(3.4rem,7vw,6.5rem)] leading-[0.94] text-primary-foreground">{modality.name}</h1>
+              <p className="max-w-xl text-xl leading-relaxed text-primary-foreground">{modality.shortDescription}</p>
+              <dl className="grid max-w-xl grid-cols-3 gap-px overflow-hidden rounded-2xl bg-primary-foreground/25">
+                {[["17","ouros"],["13","pratas"],["12","bronzes"]].map(([v,l]) => (
+                  <div key={l} className="bg-foreground/50 px-4 py-3 text-center">
+                    <dd className="font-display text-4xl leading-none text-accent">{v}</dd>
+                    <dd className="mt-1 text-sm font-semibold text-primary-foreground">{l} em 2026</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+            <figure className="relative aspect-square overflow-hidden rounded-[2rem] shadow-[0_36px_80px_-36px_rgba(0,0,0,0.65)] lg:aspect-[4/3]">
+              <Image src={modality.heroImage.src} alt={modality.heroImage.alt} fill priority sizes="(max-width:1024px) 100vw, 760px" className="object-cover object-center" />
+              <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-foreground/85 to-transparent px-6 pb-5 pt-14 text-base font-semibold text-primary-foreground">
+                Equipe Guajiru e Família Caverna com as 42 medalhas
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+      ) : (
+      <section className="relative min-h-[min(58vh,620px)] overflow-hidden border-b-4 border-accent">
+        <Image src={modality.heroImage.src} alt={modality.heroImage.alt} fill priority sizes="100vw" className="hero-kenburns object-cover object-center" />
         <div aria-hidden className="hero-overlay absolute inset-0" />
-        <div className="relative mx-auto flex min-h-[min(52vh,520px)] w-full max-w-[88rem] flex-col justify-end px-6 pb-12 pt-28">
-          <div className="hero-readable max-w-2xl space-y-4">
-            <span
-              className={`inline-flex items-center rounded-full px-3 py-1 text-xs font-bold ${accentClasses[modality.accent]}`}
-            >
-              Modalidade
-            </span>
-            <h1 className="font-display text-[clamp(2.5rem,6vw,4.5rem)] leading-[0.98] text-primary-foreground">
-              {modality.name}
-            </h1>
-            <p className="max-w-xl text-lg leading-relaxed text-primary-foreground/90">
-              {modality.shortDescription}
-            </p>
+        <div className="relative mx-auto flex min-h-[min(58vh,620px)] w-full max-w-[110rem] flex-col justify-end px-5 pb-12 pt-28 sm:px-8 lg:px-10">
+          <div className="hero-readable max-w-3xl space-y-4">
+            <span className={`inline-flex items-center rounded-full px-3.5 py-1.5 text-sm font-bold ${accentClasses[modality.accent]}`}>Modalidade</span>
+            <h1 className="font-display text-[clamp(3.2rem,7vw,6rem)] leading-[0.94] text-primary-foreground">{modality.name}</h1>
+            <p className="max-w-2xl text-xl leading-relaxed text-primary-foreground">{modality.shortDescription}</p>
           </div>
         </div>
       </section>
+      )}
 
-      <div className="mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
+      <div className="mx-auto w-full max-w-[110rem] px-5 sm:px-8 lg:px-10 py-20">
         <section>
           <SectionHeading eyebrow="Sobre" title={`${modality.name} no Guajiru`} />
           <div className="max-w-3xl space-y-4">

@@ -12,10 +12,10 @@ export function ModalityHighlights({ highlights }: ModalityHighlightsProps) {
       {highlights.map((highlight) => (
         <article
           key={highlight.title}
-          className="rounded-2xl border border-border bg-surface p-5"
+          className="rounded-3xl border border-border bg-surface p-6"
         >
           <h3 className="font-display text-2xl leading-tight text-foreground">{highlight.title}</h3>
-          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{highlight.description}</p>
+          <p className="mt-2 text-base leading-relaxed text-muted-foreground">{highlight.description}</p>
         </article>
       ))}
     </div>

@@ -45,7 +45,7 @@ export default async function HomePage() {
           className="pointer-events-none absolute -left-12 bottom-12 h-36 w-36 rounded-full bg-highlight/20 blur-3xl"
         />
 
-        <div className="relative mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
+        <div className="relative mx-auto w-full max-w-[110rem] px-5 sm:px-8 lg:px-10 py-20">
           <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
             <SectionHeading
               eyebrow="Notícias"
@@ -76,7 +76,7 @@ export default async function HomePage() {
       </section>
 
       <section data-reveal className="border-b border-border bg-background">
-        <div className="mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
+        <div className="mx-auto w-full max-w-[110rem] px-5 sm:px-8 lg:px-10 py-20">
           <SectionHeading
             eyebrow="Valores"
             title="O que nos move"
@@ -94,7 +94,7 @@ export default async function HomePage() {
                       : "border-secondary/30 bg-surface"
                 }`}
               >
-                <p aria-hidden className="font-display text-4xl leading-none text-primary/35">{String(index + 1).padStart(2, "0")}</p>
+                <p aria-hidden className="font-display text-4xl leading-none text-primary/70">{String(index + 1).padStart(2, "0")}</p>
                 <p className="mt-3 text-lg font-bold text-foreground">{value.name}</p>
                 <p className="mt-1 text-base leading-relaxed text-muted-foreground">{value.description}</p>
               </li>
@@ -104,7 +104,7 @@ export default async function HomePage() {
       </section>
 
       <section data-reveal className="border-b border-border bg-surface">
-        <div className="mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
+        <div className="mx-auto w-full max-w-[110rem] px-5 sm:px-8 lg:px-10 py-20">
           <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
             <SectionHeading
               eyebrow="Esporte"
@@ -123,7 +123,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section data-reveal className="mx-auto w-full max-w-[88rem] px-5 py-20 sm:px-8 lg:px-10">
+      <section data-reveal className="mx-auto w-full max-w-[110rem] px-5 py-20 sm:px-8 lg:px-10">
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <div>
             <SectionHeading eyebrow="Missão" title="Esporte e natureza em Extremoz" description={clubFallbacks.mission} />
@@ -142,7 +142,7 @@ export default async function HomePage() {
       </section>
 
       <section data-reveal className="border-y border-border bg-surface">
-        <div className="mx-auto w-full max-w-[88rem] px-5 py-20 sm:px-8 lg:px-10">
+        <div className="mx-auto w-full max-w-[110rem] px-5 py-20 sm:px-8 lg:px-10">
           <SectionHeading eyebrow="Perguntas frequentes" title="O Guajiru em respostas diretas" description="O essencial sobre o clube, para atletas, famílias e parceiros." />
           <div className="grid gap-4 lg:grid-cols-2">
             {[
@@ -152,7 +152,7 @@ export default async function HomePage() {
               ["Como falo com o clube ou me associo?", "Pelo WhatsApp (84) 99850-0926 ou pelo formulário de associação na página de contato. A diretoria retorna com os próximos passos."],
             ].map(([q, a]) => (
               <details key={q} className="group rounded-3xl border border-border bg-background p-6 open:shadow-[0_20px_44px_-30px_rgba(95,146,53,0.5)]">
-                <summary className="cursor-pointer list-none text-lg font-bold text-foreground marker:hidden">{q}</summary>
+                <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 text-lg font-bold text-foreground marker:hidden">{q}<span aria-hidden className="flex size-9 shrink-0 items-center justify-center rounded-full bg-accent text-xl font-bold transition-transform group-open:rotate-45">+</span></summary>
                 <p className="mt-3 text-base leading-relaxed text-muted-foreground">{a}</p>
               </details>
             ))}
@@ -161,7 +161,7 @@ export default async function HomePage() {
       </section>
 
       {gallery.length > 0 ? (
-        <section className="mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
+        <section className="mx-auto w-full max-w-[110rem] px-5 sm:px-8 lg:px-10 py-20">
           <SectionHeading eyebrow="Treinos" title="Galeria" description="Momentos dos treinos na lagoa." />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {gallery.slice(0, 6).map((image) => (

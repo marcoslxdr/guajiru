@@ -15,7 +15,7 @@ export default async function ModalidadesPage() {
   const modalities = await getAllModalities();
 
   return (
-    <div data-reveal className="mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
+    <div data-reveal className="mx-auto w-full max-w-[110rem] px-5 sm:px-8 lg:px-10 py-20">
       <SectionHeading
         as="h1"
         eyebrow="Esporte"

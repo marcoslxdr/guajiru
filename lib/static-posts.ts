@@ -14,7 +14,7 @@ export const staticPosts: Post[] = [
     slug: "remo-rumo-a-temporada-2027",
     published_at: "2026-12-18T03:53:25.000Z",
     category: "notícia",
-    cover_image_url: "/modalidades/remo/temporada-2027.svg",
+    cover_image_url: "/modalidades/remo/01.jpeg",
     status: "published",
     updated_at: "2026-12-18T03:53:25.000Z",
     body: [
@@ -29,7 +29,7 @@ export const staticPosts: Post[] = [
     id: "static-lutas-42-medalhas",
     title: "Guajiru conquista 42 medalhas e reforça preparação para a temporada 2027",
     slug: "guajiru-conquista-42-medalhas-jiu-jitsu",
-    published_at: "2026-12-18T03:09:48.000Z",
+    published_at: "2026-12-18T04:09:48.000Z",
     category: "notícia",
     cover_image_url: "/modalidades/lutas/42-medalhas.svg",
     status: "published",

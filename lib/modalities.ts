@@ -126,9 +126,9 @@ export const modalityFallbacks: Modality[] = [
         caption: "CBI Sub-15 Feminino — Foz do Iguaçu, 2025",
       },
       {
-        src: "/modalidades/basquete/eventos/copa-jhonata-2025.jpg",
-        alt: "Participação na Copa 3x3 Jhonata Fonseca",
-        caption: "Copa 3x3 Jhonata Fonseca — vice Sub-18, 2025",
+        src: "/eventos/basquete/cbi-sub15-feminino-2025/08.jpg",
+        alt: "Equipe Sub-15 feminina do Guajiru em quadra",
+        caption: "Base feminina representando Extremoz",
       },
     ],
     accent: "accent",
@@ -174,8 +174,8 @@ export const modalityFallbacks: Modality[] = [
       "Os treinos trabalham técnica de corrida, preparação física e mentalidade competitiva alinhada aos valores do Guajiru.",
     ],
     heroImage: {
-      src: "/modalidades/atletismo/eventos/estadual-2025.jpg",
-      alt: "Atletas do Guajiru no Estadual de Atletismo 2025",
+      src: "/modalidades/atletismo/eventos/trofeu-brasil-2025.jpg",
+      alt: "Guajiru no Troféu Brasil de Atletismo 2025",
     },
     gallery: [
       {

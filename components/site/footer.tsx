@@ -14,7 +14,7 @@ const modalities = [
 export function Footer({ address }: { address?: string }) {
   return (
     <footer className="mt-auto bg-foreground text-primary-foreground">
-      <div className="mx-auto w-full max-w-[88rem] px-5 py-14 sm:px-8 lg:px-10">
+      <div className="mx-auto w-full max-w-[110rem] px-5 py-10 sm:px-8 lg:px-10">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr]">
           <div className="space-y-5">
             <Link href="/" className="inline-flex min-h-12 items-center gap-3">

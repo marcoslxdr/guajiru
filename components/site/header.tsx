@@ -30,8 +30,8 @@ export function Header({
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 border-b border-primary-foreground/10 bg-primary shadow-[0_4px_24px_-4px_rgba(26,26,26,0.35)]">
-      <div className="relative mx-auto flex w-full max-w-[88rem] items-center justify-between gap-4 px-6 py-3">
+    <header className="sticky top-0 z-50 border-b border-primary-foreground/10 bg-[#1e4518] shadow-[0_4px_24px_-4px_rgba(26,26,26,0.35)]">
+      <div className="relative mx-auto flex w-full max-w-[110rem] items-center justify-between gap-4 px-6 py-3">
         <Link href="/" className="flex items-center gap-3">
           <Image
             src={CLUB_LOGO.src}
@@ -57,7 +57,7 @@ export function Header({
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
+                  className={`rounded-lg px-3.5 py-2.5 text-base font-semibold transition-colors ${
                     active
                       ? "bg-accent text-foreground"
                       : "text-primary-foreground/85 hover:bg-primary-foreground/10 hover:text-primary-foreground"
@@ -76,7 +76,7 @@ export function Header({
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
+                  className={`rounded-lg px-3.5 py-2.5 text-base font-semibold transition-colors ${
                     active
                       ? "bg-accent text-foreground"
                       : "text-primary-foreground/85 hover:bg-primary-foreground/10 hover:text-primary-foreground"
@@ -97,7 +97,7 @@ export function Header({
             href="/admin/login"
             aria-label="Área de login"
             title="Entrar"
-            className="flex h-10 w-10 items-center justify-center rounded-xl border border-primary-foreground/25 bg-primary-foreground/10 text-primary-foreground transition-colors hover:bg-primary-foreground/20"
+            className="flex h-12 w-12 items-center justify-center rounded-xl border border-primary-foreground/25 bg-primary-foreground/10 text-primary-foreground transition-colors hover:bg-primary-foreground/20"
           >
             <svg
               aria-hidden

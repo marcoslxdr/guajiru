@@ -25,7 +25,7 @@ export default async function DiretoriaPage() {
   const article13Note = page?.article13_note ?? clubFallbacks.article13Note;
 
   return (
-    <div data-reveal className="mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
+    <div data-reveal className="mx-auto w-full max-w-[110rem] px-5 sm:px-8 lg:px-10 py-20">
       <SectionHeading
         eyebrow="Governança"
         title="Diretoria e Conselho Fiscal"

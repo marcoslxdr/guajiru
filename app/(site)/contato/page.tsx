@@ -19,7 +19,7 @@ export default async function ContatoPage() {
   const address = settings?.address ?? clubFallbacks.address;
 
   return (
-    <div data-reveal className="mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
+    <div data-reveal className="mx-auto w-full max-w-[110rem] px-5 sm:px-8 lg:px-10 py-20">
       <SectionHeading as="h1" eyebrow="Contato" title="Fale com o clube" description={address} />
 
       <div className="mb-12 grid gap-4 rounded-3xl border border-border bg-surface p-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -68,7 +68,7 @@ export default async function ContatoPage() {
         <div className="overflow-hidden rounded-2xl border border-border">
           <iframe
             title="Mapa Extremoz RN"
-            src={`https://www.openstreetmap.org/export/embed.html?bbox=${lng - 0.012}%2C${lat - 0.012}%2C${lng + 0.012}%2C${lat + 0.012}&layer=mapnik&marker=${lat}%2C${lng}`}
+            src={`https://www.openstreetmap.org/export/embed.html?bbox=${lng - 0.006}%2C${lat - 0.006}%2C${lng + 0.006}%2C${lat + 0.006}&layer=mapnik&marker=${lat}%2C${lng}`}
             className="h-80 w-full"
             loading="lazy"
           />

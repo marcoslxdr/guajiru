@@ -13,7 +13,7 @@ export function Hero({ foundingDate }: { slogan?: string; foundingDate: string }
     <section className="relative overflow-hidden border-b-4 border-accent bg-foreground">
       <HeroBackgroundSlider />
       <div aria-hidden className="hero-overlay absolute inset-0" />
-      <div className="relative mx-auto flex min-h-[min(92vh,960px)] w-full max-w-[88rem] flex-col justify-end px-5 pb-12 pt-28 sm:px-8 sm:pb-16 lg:px-10 lg:justify-center lg:pb-20">
+      <div className="relative mx-auto flex min-h-[min(92vh,960px)] w-full max-w-[110rem] flex-col justify-end px-5 pb-12 pt-28 sm:px-8 sm:pb-16 lg:px-10 lg:justify-center lg:pb-20">
         <div className="hero-readable max-w-3xl space-y-6">
           <div className="rise-in flex flex-wrap items-center gap-x-4 gap-y-2">
             <span className="inline-flex items-center rounded-full bg-accent px-3.5 py-1.5 text-sm font-bold text-foreground">
