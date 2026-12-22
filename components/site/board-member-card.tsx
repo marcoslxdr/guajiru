@@ -21,7 +21,7 @@ export function BoardMemberCard({ role, name, photo }: BoardMemberCardProps) {
         </div>
       ) : null}
       <div>
-        <p className="font-display text-2xl leading-none text-primary">{role}</p>
+        <p className="font-display text-2xl leading-none text-secondary">{role}</p>
         <p className="mt-2 text-base font-semibold text-foreground">{name || "A definir"}</p>
       </div>
     </article>

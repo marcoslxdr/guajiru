@@ -13,7 +13,7 @@ export default async function NoticiasPage() {
   const posts = await getAllPosts();
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-6 py-20">
+    <div data-reveal className="mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
       <SectionHeading
         as="h1"
         eyebrow="Notícias"
@@ -22,15 +22,10 @@ export default async function NoticiasPage() {
       />
 
       {posts.length ? (
-        <div className="space-y-10">
-          <NewsCard post={posts[0]} featured />
-          {posts.length > 1 ? (
-            <div className="grid gap-8 border-t border-border pt-10 md:grid-cols-2">
-              {posts.slice(1).map((post) => (
-                <NewsCard key={post.id} post={post} />
-              ))}
-            </div>
-          ) : null}
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {posts.map((post) => (
+            <NewsCard key={post.id} post={post} variant="tile" />
+          ))}
         </div>
       ) : (
         <p className="text-muted-foreground">Nenhuma notícia publicada ainda. Volte em breve.</p>

@@ -31,7 +31,7 @@ export function Header({
 
   return (
     <header className="sticky top-0 z-50 border-b border-primary-foreground/10 bg-primary shadow-[0_4px_24px_-4px_rgba(26,26,26,0.35)]">
-      <div className="relative mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-6 py-3">
+      <div className="relative mx-auto flex w-full max-w-[88rem] items-center justify-between gap-4 px-6 py-3">
         <Link href="/" className="flex items-center gap-3">
           <Image
             src={CLUB_LOGO.src}

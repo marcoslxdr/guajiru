@@ -206,7 +206,7 @@ export const clubFallbacks = {
       date: "2025",
       title: "Copa 3x3 Jhonata Fonseca",
       summary:
-        "Participação da copa Jonathan Fonseca de Basketball 3x3, com dois times sub-18, garantimos o vice-campeonato da categoria. Um início de trabalho que pouco a pouco colherá frutos.",
+        "Participação da Copa Jhonata Fonseca de Basketball 3x3, com dois times sub-18, garantimos o vice-campeonato da categoria. Um início de trabalho que pouco a pouco colherá frutos.",
       modality: "basquete",
     },
     {

@@ -14,7 +14,7 @@ export const staticPosts: Post[] = [
     slug: "remo-rumo-a-temporada-2027",
     published_at: "2026-12-18T03:53:25.000Z",
     category: "notícia",
-    cover_image_url: "/modalidades/remo/01.jpeg",
+    cover_image_url: "/modalidades/remo/temporada-2027.svg",
     status: "published",
     updated_at: "2026-12-18T03:53:25.000Z",
     body: [
@@ -31,12 +31,12 @@ export const staticPosts: Post[] = [
     slug: "guajiru-conquista-42-medalhas-jiu-jitsu",
     published_at: "2026-12-18T03:09:48.000Z",
     category: "notícia",
-    cover_image_url: null,
+    cover_image_url: "/modalidades/lutas/42-medalhas.svg",
     status: "published",
     updated_at: "2026-12-18T03:09:48.000Z",
     body: [
       "O Clube Desportivo Guajiru alcançou um resultado expressivo no jiu-jítsu ao conquistar 42 medalhas em campeonato realizado no dia 13 de dezembro. A equipe subiu ao pódio 17 vezes para receber o ouro, 13 para a prata e 12 para o bronze, confirmando a força do trabalho desenvolvido pela modalidade.",
-      "🥇 17 medalhas de ouro\n🥈 13 medalhas de prata\n🥉 12 medalhas de bronze",
+      "Foram 17 medalhas de ouro, 13 de prata e 12 de bronze.",
       "O desempenho é fruto da parceria entre o Guajiru e a Família Caverna, liderada pelo professor Tullhão, responsável pela condução técnica da equipe. A união entre o clube e a academia tem fortalecido a formação dos atletas, aliando disciplina, preparação competitiva e compromisso com a evolução esportiva.",
       "Mais do que um resultado isolado, a campanha representa um passo importante na construção de um projeto sólido e ambicioso. O Guajiru já trabalha na preparação para a temporada 2027, com objetivos traçados nos cenários regional, nacional e internacional.",
       "A conquista das 42 medalhas demonstra o potencial da equipe e reforça a vocação poliesportiva do Clube Desportivo Guajiru, que segue investindo na formação de atletas e na consolidação de seu nome no esporte potiguar.",

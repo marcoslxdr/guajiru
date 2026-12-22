@@ -54,7 +54,7 @@ export default async function ModalityDetailPage({ params }: PageProps) {
           className={modality.heroImage.src.includes("logo") ? "object-contain object-right p-10 opacity-90" : "object-cover"}
         />
         <div aria-hidden className="hero-overlay absolute inset-0" />
-        <div className="relative mx-auto flex min-h-[min(52vh,520px)] w-full max-w-6xl flex-col justify-end px-6 pb-12 pt-28">
+        <div className="relative mx-auto flex min-h-[min(52vh,520px)] w-full max-w-[88rem] flex-col justify-end px-6 pb-12 pt-28">
           <div className="hero-readable max-w-2xl space-y-4">
             <span
               className={`inline-flex items-center rounded-full px-3 py-1 text-xs font-bold ${accentClasses[modality.accent]}`}
@@ -71,7 +71,7 @@ export default async function ModalityDetailPage({ params }: PageProps) {
         </div>
       </section>
 
-      <div className="mx-auto w-full max-w-6xl px-6 py-20">
+      <div className="mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
         <section>
           <SectionHeading eyebrow="Sobre" title={`${modality.name} no Guajiru`} />
           <div className="max-w-3xl space-y-4">

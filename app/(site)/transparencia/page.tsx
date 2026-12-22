@@ -53,7 +53,7 @@ export default async function TransparenciaPage() {
   const lastUpdated = latestDocumentTimestamp(documents);
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-6 py-20">
+    <div data-reveal className="mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
       <SectionHeading
         as="h1"
         eyebrow="Transparência ativa"

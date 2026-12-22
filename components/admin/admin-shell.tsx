@@ -13,7 +13,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen bg-background">
       <header className="border-b border-border bg-surface">
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
+        <div className="mx-auto flex h-16 max-w-[88rem] items-center justify-between px-4 sm:px-6">
           <Link href="/admin/posts" className="flex items-center gap-3">
             <Image src="/logo-colorida.png" alt="Clube Guajiru" width={36} height={36} />
             <span className="text-sm font-semibold text-foreground">Admin · Clube Guajiru</span>
@@ -26,7 +26,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
         </div>
       </header>
 
-      <div className="mx-auto grid max-w-6xl gap-6 px-4 py-6 sm:px-6 lg:grid-cols-[12rem_1fr]">
+      <div className="mx-auto grid max-w-[88rem] gap-6 px-4 py-6 sm:px-6 lg:grid-cols-[12rem_1fr]">
         <nav className="flex gap-2 lg:flex-col lg:gap-1">
           {navItems.map((item) => (
             <Link

@@ -101,19 +101,19 @@ export const modalityFallbacks: Modality[] = [
         caption: "Treino de fundamentos e movimentação em quadra",
       },
       {
-        src: "/modalidades/basquete/02.jpeg",
-        alt: "Atletas de basquete em aquecimento no clube",
-        caption: "Aquecimento e preparação antes da sessão",
+        src: "/eventos/basquete/cbi-sub15-feminino-2025/06.jpg",
+        alt: "Equipe Sub-15 feminina em jogo no CBI 2025",
+        caption: "CBI Sub-15 Feminino: 14ª melhor equipe do país",
       },
       {
-        src: "/modalidades/basquete/03.jpeg",
-        alt: "Equipe de basquete reunida no centro da quadra",
-        caption: "Espírito de equipe no centro da quadra",
+        src: "/eventos/basquete/cbi-sub15-feminino-2025/05.jpg",
+        alt: "Atleta do Guajiru no CBI Sub-15 Feminino 2025",
+        caption: "Formação e competição nacional em Foz do Iguaçu",
       },
       {
-        src: "/modalidades/basquete/04.jpeg",
-        alt: "Momento de treino coletivo de basquete",
-        caption: "Treino coletivo com foco em jogo em equipe",
+        src: "/eventos/basquete/copa-3x3-jhonata-fonseca-2025/01.jpg",
+        alt: "Jogo da Copa 3x3 Jhonata Fonseca",
+        caption: "Copa 3x3 Jhonata Fonseca: vice Sub-18 em 2025",
       },
       {
         src: "/modalidades/basquete/eventos/3x3-2024.jpg",
@@ -174,8 +174,8 @@ export const modalityFallbacks: Modality[] = [
       "Os treinos trabalham técnica de corrida, preparação física e mentalidade competitiva alinhada aos valores do Guajiru.",
     ],
     heroImage: {
-      src: "/modalidades/atletismo/eventos/festival-recife-2025.jpg",
-      alt: "Carlos Henrique da Silva Macedo, campeão Sub-20 no arremesso de peso",
+      src: "/modalidades/atletismo/eventos/estadual-2025.jpg",
+      alt: "Atletas do Guajiru no Estadual de Atletismo 2025",
     },
     gallery: [
       {
@@ -192,11 +192,6 @@ export const modalityFallbacks: Modality[] = [
         src: "/modalidades/atletismo/eventos/trofeu-brasil-2025.jpg",
         alt: "Participação no Troféu Brasil de Atletismo 2025",
         caption: "XLIV Troféu Brasil Loterias Caixa 2025",
-      },
-      {
-        src: "/modalidades/atletismo/01.jpeg",
-        alt: "Corredores em prova de atletismo",
-        caption: "Atletismo — velocidade e resistência em pista",
       },
     ],
     accent: "secondary",
@@ -243,10 +238,16 @@ export const modalityFallbacks: Modality[] = [
       "O Guajiru já trabalha na preparação para a temporada 2027, com objetivos traçados nos cenários regional, nacional e internacional.",
     ],
     heroImage: {
-      src: "/logo-colorida.png",
-      alt: "Lutas do Guajiru: 42 medalhas no jiu-jítsu, 17 ouros, 13 pratas e 12 bronzes",
+      src: "/modalidades/lutas/42-medalhas.svg",
+      alt: "Equipe Guajiru e Família Caverna com as 42 medalhas do jiu-jítsu",
     },
-    gallery: [],
+    gallery: [
+      {
+        src: "/modalidades/lutas/42-medalhas.svg",
+        alt: "Atletas do Guajiru e da Família Caverna exibindo medalhas",
+        caption: "42 medalhas em dezembro de 2026: 17 ouros, 13 pratas e 12 bronzes",
+      },
+    ],
     accent: "secondary",
     keywords: ["lutas Extremoz", "jiu-jítsu Guajiru", "jiu-jítsu Extremoz RN"],
     location: null,

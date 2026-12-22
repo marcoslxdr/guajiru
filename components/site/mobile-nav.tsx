@@ -20,10 +20,6 @@ export function MobileNav({ modalities }: { modalities: ModalityNavLink[] }) {
   const pathname = usePathname();
 
   useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
-
-  useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
@@ -38,7 +34,7 @@ export function MobileNav({ modalities }: { modalities: ModalityNavLink[] }) {
         aria-controls="mobile-menu"
         aria-label={open ? "Fechar menu" : "Abrir menu"}
         onClick={() => setOpen((value) => !value)}
-        className="flex h-10 w-10 items-center justify-center rounded-xl border border-primary-foreground/25 bg-primary-foreground/10 text-primary-foreground transition-colors hover:bg-primary-foreground/20"
+        className="flex h-12 w-12 items-center justify-center rounded-xl border border-primary-foreground/25 bg-primary-foreground/10 text-primary-foreground transition-colors hover:bg-primary-foreground/20"
       >
         <span className="sr-only">{open ? "Fechar" : "Menu"}</span>
         <svg
@@ -78,6 +74,7 @@ export function MobileNav({ modalities }: { modalities: ModalityNavLink[] }) {
             <Link
               key={item.href}
               href={item.href}
+              onClick={() => setOpen(false)}
               className={`block rounded-xl px-4 py-3 text-sm font-medium transition-colors ${
                 active ? "bg-primary text-primary-foreground" : "text-foreground hover:bg-muted"
               }`}
@@ -95,6 +92,7 @@ export function MobileNav({ modalities }: { modalities: ModalityNavLink[] }) {
             <Link
               key={item.href}
               href={item.href}
+              onClick={() => setOpen(false)}
               className={`block rounded-xl px-4 py-3 text-sm font-medium transition-colors ${
                 active ? "bg-primary text-primary-foreground" : "text-foreground hover:bg-muted"
               }`}

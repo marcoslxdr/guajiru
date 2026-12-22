@@ -27,7 +27,7 @@ export function NewsCard({
 }) {
   if (variant === "tile") {
     return (
-      <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-[0_16px_40px_-28px_rgba(26,26,26,0.2)] transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-[0_24px_48px_-24px_rgba(95,146,53,0.25)]">
+      <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-surface shadow-[0_16px_40px_-28px_rgba(26,26,26,0.2)] transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-[0_24px_48px_-24px_rgba(95,146,53,0.25)]">
         {post.cover_image_url ? (
           <Link href={`/noticias/${post.slug}`} className="relative block aspect-[16/10] overflow-hidden">
             <Image
@@ -61,7 +61,10 @@ export function NewsCard({
               {post.title}
             </Link>
           </h3>
-          <Link href={`/noticias/${post.slug}`} className="link-arrow mt-auto w-fit text-xs">
+          <p className="line-clamp-3 text-base leading-relaxed text-muted-foreground">
+            {(post.body ?? "").replace(/[#*_>]/g, "").split("\n").find((line) => line.trim().length > 40)}
+          </p>
+          <Link href={`/noticias/${post.slug}`} className="link-arrow mt-auto min-h-12 w-fit text-sm">
             Ler matéria
             <span aria-hidden>→</span>
           </Link>

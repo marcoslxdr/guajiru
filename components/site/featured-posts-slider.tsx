@@ -157,9 +157,12 @@ export function FeaturedPostsSlider({ posts }: FeaturedPostsSliderProps) {
                   </Link>
                 </h3>
 
+                <p className="line-clamp-2 max-w-2xl text-base leading-relaxed text-primary-foreground/90">
+                  {(post.body ?? "").replace(/[#*_>]/g, "").split("\n").find((line) => line.trim().length > 40)}
+                </p>
                 <Link
                   href={`/noticias/${post.slug}`}
-                  className="inline-flex items-center gap-2 rounded-full bg-primary-foreground/12 px-5 py-2.5 text-sm font-semibold text-primary-foreground backdrop-blur-sm transition-colors hover:bg-primary-foreground/20"
+                  className="inline-flex min-h-12 items-center gap-2 rounded-full bg-primary-foreground/12 px-5 py-2.5 text-sm font-semibold text-primary-foreground backdrop-blur-sm transition-colors hover:bg-primary-foreground/20"
                   tabIndex={index === activeIndex ? 0 : -1}
                 >
                   Ler matéria
@@ -189,7 +192,7 @@ export function FeaturedPostsSlider({ posts }: FeaturedPostsSliderProps) {
                 goTo(activeIndex - 1);
                 resetAutoplay();
               }}
-              className="inline-flex size-10 items-center justify-center rounded-full border border-primary-foreground/25 bg-foreground/30 text-primary-foreground backdrop-blur-sm transition-colors hover:bg-foreground/45"
+              className="inline-flex size-12 items-center justify-center rounded-full border border-primary-foreground/25 bg-foreground/30 text-primary-foreground backdrop-blur-sm transition-colors hover:bg-foreground/45"
             >
               <ChevronIcon direction="left" />
             </button>
@@ -200,14 +203,14 @@ export function FeaturedPostsSlider({ posts }: FeaturedPostsSliderProps) {
                 goTo(activeIndex + 1);
                 resetAutoplay();
               }}
-              className="inline-flex size-10 items-center justify-center rounded-full border border-primary-foreground/25 bg-foreground/30 text-primary-foreground backdrop-blur-sm transition-colors hover:bg-foreground/45"
+              className="inline-flex size-12 items-center justify-center rounded-full border border-primary-foreground/25 bg-foreground/30 text-primary-foreground backdrop-blur-sm transition-colors hover:bg-foreground/45"
             >
               <ChevronIcon direction="right" />
             </button>
           </div>
 
           <div
-            className="absolute bottom-6 left-6 flex items-center gap-2 sm:bottom-8 sm:left-8"
+            className="absolute bottom-3 left-6 flex items-center gap-2 sm:bottom-5 sm:left-8"
             role="tablist"
             aria-label="Slides de notícias"
           >
@@ -222,12 +225,14 @@ export function FeaturedPostsSlider({ posts }: FeaturedPostsSliderProps) {
                   goTo(index);
                   resetAutoplay();
                 }}
-                className={`h-2 rounded-full transition-all duration-300 ${
+                className={`flex h-12 items-center justify-center rounded-full transition-all duration-300 ${
                   index === activeIndex
-                    ? "w-8 bg-accent"
-                    : "w-2 bg-primary-foreground/45 hover:bg-primary-foreground/70"
+                    ? "w-12 [&>span]:w-8 [&>span]:bg-accent"
+                     : "w-8 [&>span]:w-2 [&>span]:bg-primary-foreground/45 hover:[&>span]:bg-primary-foreground/70"
                 }`}
-              />
+              >
+                <span aria-hidden className="block h-2 rounded-full transition-all duration-300" />
+              </button>
             ))}
           </div>
         </>

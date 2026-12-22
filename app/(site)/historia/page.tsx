@@ -24,7 +24,7 @@ export default async function HistoriaPage() {
   const milestones = clubFallbacks.historyMilestones;
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-6 py-20">
+    <div data-reveal className="mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
       <SectionHeading
         eyebrow="História"
         title="Origem do clube"

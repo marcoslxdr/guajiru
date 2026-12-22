@@ -1,58 +1,25 @@
 import Image from "next/image";
 import type { ModalityImage } from "@/lib/supabase/types";
 
-type ModalityGalleryProps = {
-  images: ModalityImage[];
-};
-
-function GalleryFigure({ image, className }: { image: ModalityImage; className?: string }) {
-  return (
-    <figure className={`overflow-hidden rounded-2xl border border-border bg-surface ${className ?? ""}`}>
-      <Image
-        src={image.src}
-        alt={image.alt}
-        width={720}
-        height={540}
-        className="aspect-[4/3] w-full object-cover"
-      />
-      {image.caption ? (
-        <figcaption className="px-4 py-3 text-sm text-muted-foreground">{image.caption}</figcaption>
-      ) : null}
-    </figure>
-  );
-}
-
-export function ModalityGallery({ images }: ModalityGalleryProps) {
+export function ModalityGallery({ images }: { images: ModalityImage[] }) {
   if (!images.length) return null;
-
-  if (images.length === 1) {
-    return (
-      <div className="max-w-2xl">
-        <GalleryFigure image={images[0]} />
-      </div>
-    );
-  }
-
-  if (images.length === 2) {
-    return (
-      <div className="grid gap-4 sm:grid-cols-2">
-        {images.map((image) => (
-          <GalleryFigure key={image.src} image={image} />
-        ))}
-      </div>
-    );
-  }
-
-  const [featured, ...rest] = images;
-
   return (
-    <div className="grid gap-4 lg:grid-cols-2">
-      <GalleryFigure image={featured} className="lg:row-span-2" />
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-        {rest.map((image) => (
-          <GalleryFigure key={image.src} image={image} />
-        ))}
-      </div>
+    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {images.map((image, index) => (
+        <figure
+          key={image.src + index}
+          data-reveal
+          className={`group overflow-hidden rounded-3xl border border-border bg-surface shadow-[0_18px_44px_-30px_rgba(26,26,26,0.35)] ${index === 0 && images.length > 2 ? "sm:col-span-2" : ""}`}
+        >
+          <div className="relative aspect-[4/3] overflow-hidden">
+            <Image src={image.src} alt={image.alt} fill sizes="(max-width: 768px) 100vw, 640px"
+              className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.05]" />
+          </div>
+          {image.caption ? (
+            <figcaption className="px-5 py-3.5 text-sm font-medium text-muted-foreground">{image.caption}</figcaption>
+          ) : null}
+        </figure>
+      ))}
     </div>
   );
 }

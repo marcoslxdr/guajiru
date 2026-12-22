@@ -19,10 +19,10 @@ export default async function ContatoPage() {
   const address = settings?.address ?? clubFallbacks.address;
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-6 py-20">
+    <div data-reveal className="mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-10 py-20">
       <SectionHeading as="h1" eyebrow="Contato" title="Fale com o clube" description={address} />
 
-      <div className="mb-12 grid gap-4 rounded-2xl border border-border bg-surface p-6 sm:grid-cols-3">
+      <div className="mb-12 grid gap-4 rounded-3xl border border-border bg-surface p-6 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="text-xs font-semibold uppercase tracking-wide text-secondary">WhatsApp</p>
           <a
@@ -39,6 +39,11 @@ export default async function ContatoPage() {
           <p className="mt-1 font-semibold text-foreground">R. Ver. Carmélio Pignatário, Extremoz, RN</p>
         </div>
         <div>
+          <p className="text-xs font-semibold uppercase tracking-wide text-secondary">E-mail e Instagram</p>
+          <a href="mailto:diretoria@clubeguajiru.org.br" className="mt-1 block font-semibold text-primary hover:underline">diretoria@clubeguajiru.org.br</a>
+          <a href="https://www.instagram.com/clubedeguajiru" target="_blank" rel="noreferrer" className="font-semibold text-primary hover:underline">@clubedeguajiru</a>
+        </div>
+        <div>
           <p className="text-xs font-semibold uppercase tracking-wide text-secondary">Funcionamento</p>
           <p className="mt-1 font-semibold text-foreground">Seg a sex, 5h às 17h30 · Sáb, 5h às 12h</p>
         </div>
@@ -46,12 +51,14 @@ export default async function ContatoPage() {
 
       <div className="grid gap-12 lg:grid-cols-2">
         <section id="contato" className="scroll-mt-28">
-          <h2 className="mb-6 font-[family-name:var(--font-bebas)] text-3xl tracking-wide">Contato geral</h2>
+          <h2 className="mb-3 font-display text-4xl tracking-wide">Contato geral</h2>
+          <p className="mb-6 max-w-xl text-base leading-relaxed text-muted-foreground">Para parcerias, imprensa, documentos e assuntos institucionais.</p>
           <ContactForm />
         </section>
 
         <section id="associar" className="scroll-mt-28">
-          <h2 className="mb-6 font-[family-name:var(--font-bebas)] text-3xl tracking-wide">Quero me associar</h2>
+          <h2 className="mb-3 font-display text-4xl tracking-wide">Quero me associar</h2>
+          <p className="mb-6 max-w-xl text-base leading-relaxed text-muted-foreground">Para treinar no clube: escolha a modalidade e envie seus dados. A diretoria retorna pelo contato informado com categorias, horários e próximos passos.</p>
           <AssociacaoForm modalityOptions={modalityOptions} />
         </section>
       </div>
@@ -61,7 +68,7 @@ export default async function ContatoPage() {
         <div className="overflow-hidden rounded-2xl border border-border">
           <iframe
             title="Mapa Extremoz RN"
-            src={`https://www.openstreetmap.org/export/embed.html?bbox=${lng - 0.05}%2C${lat - 0.05}%2C${lng + 0.05}%2C${lat + 0.05}&layer=mapnik&marker=${lat}%2C${lng}`}
+            src={`https://www.openstreetmap.org/export/embed.html?bbox=${lng - 0.012}%2C${lat - 0.012}%2C${lng + 0.012}%2C${lat + 0.012}&layer=mapnik&marker=${lat}%2C${lng}`}
             className="h-80 w-full"
             loading="lazy"
           />

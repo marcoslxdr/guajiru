@@ -2,6 +2,7 @@ import { AccessibilityProvider } from "@/components/site/accessibility-provider"
 import { Footer } from "@/components/site/footer";
 import { Header } from "@/components/site/header";
 import { WhatsAppFloat } from "@/components/site/whatsapp-float";
+import { RevealObserver } from "@/components/site/reveal-observer";
 import { clubFallbacks } from "@/lib/fallbacks";
 import { buildSiteSearchIndex } from "@/lib/site-search";
 import {
@@ -36,7 +37,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
 
   return (
     <AccessibilityProvider>
-      <div className="flex min-h-full flex-col">
+      <div className="flex min-h-dvh flex-col">
         <a href="#conteudo-principal" className="skip-link">
           Ir para o conteúdo principal
         </a>
@@ -46,6 +47,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
         </main>
         <Footer address={settings?.address ?? clubFallbacks.address} />
         <WhatsAppFloat />
+        <RevealObserver />
       </div>
     </AccessibilityProvider>
   );

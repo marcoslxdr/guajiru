@@ -127,7 +127,7 @@ export function DocumentList({ documents }: { documents: TransparencyDocument[] 
 
         <p className="text-xs text-muted-foreground" aria-live="polite">
           {filtered.length === documents.length
-            ? `${documents.length} documento${documents.length === 1 ? "" : "s"} disponível${documents.length === 1 ? "" : "is"}`
+            ? `${documents.length} documento${documents.length === 1 ? "" : "s"} ${documents.length === 1 ? "disponível" : "disponíveis"}`
             : `${filtered.length} de ${documents.length} documento${documents.length === 1 ? "" : "s"}`}
         </p>
       </div>

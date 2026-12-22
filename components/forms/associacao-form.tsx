@@ -84,7 +84,7 @@ export function AssociacaoForm({ modalityOptions }: AssociacaoFormProps) {
 
       <TurnstileWidget onVerify={setTurnstileToken} />
 
-      <button type="submit" disabled={status === "loading"} className="btn-secondary">
+      <button type="submit" disabled={status === "loading"} className="btn-primary min-h-12 px-8 text-base">
         {status === "loading" ? "Enviando..." : "Quero me associar"}
       </button>
 
