@@ -19,7 +19,7 @@ export function Hero({ foundingDate }: { slogan?: string; foundingDate: string }
             <span className="inline-flex items-center rounded-full bg-accent px-3.5 py-1.5 text-sm font-bold text-foreground">
               Remo · Basquete · Atletismo · Lutas
             </span>
-            <p className="text-base font-semibold text-primary-foreground">
+            <p className="rounded-full bg-foreground/55 px-3.5 py-1.5 text-base font-bold text-primary-foreground backdrop-blur-sm">
               Extremoz, RN · Fundado em {foundingDate}
             </p>
           </div>
@@ -40,7 +40,7 @@ export function Hero({ foundingDate }: { slogan?: string; foundingDate: string }
             <div key={item.label} className="bg-foreground/55 px-5 py-4">
               <dt className="sr-only">{item.label}</dt>
               <dd className="font-display text-4xl leading-none text-accent">{item.value}</dd>
-              <dd className="mt-1.5 text-sm font-medium leading-snug text-primary-foreground">{item.label}</dd>
+              <dd className="mt-1.5 text-base font-semibold leading-snug text-primary-foreground">{item.label}</dd>
             </div>
           ))}
         </dl>

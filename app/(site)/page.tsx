@@ -94,7 +94,7 @@ export default async function HomePage() {
                       : "border-secondary/30 bg-surface"
                 }`}
               >
-                <p aria-hidden className="font-display text-4xl leading-none text-primary/70">{String(index + 1).padStart(2, "0")}</p>
+                <p aria-hidden className="font-display text-4xl leading-none text-primary">{String(index + 1).padStart(2, "0")}</p>
                 <p className="mt-3 text-lg font-bold text-foreground">{value.name}</p>
                 <p className="mt-1 text-base leading-relaxed text-muted-foreground">{value.description}</p>
               </li>
@@ -132,7 +132,7 @@ export default async function HomePage() {
             </Link>
           </div>
           <figure className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-[0_32px_70px_-36px_rgba(26,26,26,0.5)]">
-            <Image src="/eventos/basquete/cbi-sub15-feminino-2025/06.jpg" alt="Equipe Sub-15 feminina do Guajiru em competição nacional" fill sizes="(max-width:1024px) 100vw, 640px" className="object-cover" />
+            <Image src="/eventos/basquete/cbi-sub15-feminino-2025/06.jpg" alt="Equipe Sub-15 feminina do Guajiru em competição nacional" fill sizes="(max-width:1024px) 100vw, 640px" className="object-cover object-[center_18%]" />
             <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-foreground/85 to-transparent px-6 pb-5 pt-14 text-base font-semibold text-primary-foreground">
               Basquete Sub-15 feminino: 14ª melhor equipe do país no CBI 2025
             </figcaption>

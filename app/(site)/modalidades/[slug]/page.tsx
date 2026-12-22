@@ -44,18 +44,18 @@ export default async function ModalityDetailPage({ params }: PageProps) {
 
   return (
     <>
-      {modality.slug === "lutas" ? (
+      {modality.slug === "lutas" || modality.slug === "atletismo" ? (
         <section className="relative overflow-hidden border-b-4 border-accent bg-[linear-gradient(120deg,#16300f_20%,#2f5c22_62%,#8f4662)]">
           <div className="relative mx-auto grid w-full max-w-[110rem] items-center gap-10 px-5 py-14 sm:px-8 lg:grid-cols-[1.1fr_1fr] lg:px-10 lg:py-20">
             <div className="hero-readable space-y-5">
-              <span className="inline-flex items-center rounded-full bg-accent px-3.5 py-1.5 text-sm font-bold text-foreground">Modalidade · Jiu-jítsu</span>
+              <span className="inline-flex items-center rounded-full bg-accent px-3.5 py-1.5 text-sm font-bold text-foreground">Modalidade{modality.slug === "lutas" ? " · Jiu-jítsu" : ""}</span>
               <h1 className="font-display text-[clamp(3.4rem,7vw,6.5rem)] leading-[0.94] text-primary-foreground">{modality.name}</h1>
               <p className="max-w-xl text-xl leading-relaxed text-primary-foreground">{modality.shortDescription}</p>
               <dl className="grid max-w-xl grid-cols-3 gap-px overflow-hidden rounded-2xl bg-primary-foreground/25">
-                {[["17","ouros"],["13","pratas"],["12","bronzes"]].map(([v,l]) => (
+                {(modality.slug === "lutas" ? [["17","ouros"],["13","pratas"],["12","bronzes"]] : [["2","ouros no Estadual"],["1","bronze no Estadual"],["2025","Troféu Brasil"]]).map(([v,l]) => (
                   <div key={l} className="bg-foreground/50 px-4 py-3 text-center">
                     <dd className="font-display text-4xl leading-none text-accent">{v}</dd>
-                    <dd className="mt-1 text-sm font-semibold text-primary-foreground">{l} em 2026</dd>
+                    <dd className="mt-1 text-sm font-semibold text-primary-foreground">{l}</dd>
                   </div>
                 ))}
               </dl>
@@ -63,7 +63,7 @@ export default async function ModalityDetailPage({ params }: PageProps) {
             <figure className="relative aspect-square overflow-hidden rounded-[2rem] shadow-[0_36px_80px_-36px_rgba(0,0,0,0.65)] lg:aspect-[4/3]">
               <Image src={modality.heroImage.src} alt={modality.heroImage.alt} fill priority sizes="(max-width:1024px) 100vw, 760px" className="object-cover object-center" />
               <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-foreground/85 to-transparent px-6 pb-5 pt-14 text-base font-semibold text-primary-foreground">
-                Equipe Guajiru e Família Caverna com as 42 medalhas
+                {modality.slug === "lutas" ? "Equipe Guajiru e Família Caverna com as 42 medalhas" : "Guajiru no Troféu Brasil de Atletismo 2025"}
               </figcaption>
             </figure>
           </div>
@@ -85,10 +85,10 @@ export default async function ModalityDetailPage({ params }: PageProps) {
       <div className="mx-auto w-full max-w-[110rem] px-5 sm:px-8 lg:px-10 py-20">
         <section>
           <SectionHeading eyebrow="Sobre" title={`${modality.name} no Guajiru`} />
-          <div className="max-w-3xl space-y-4">
-            <p className="text-base leading-relaxed text-muted-foreground">{modality.description}</p>
+          <div className="grid max-w-none gap-6 text-lg lg:grid-cols-2">
+            <p className="text-lg leading-relaxed text-muted-foreground">{modality.description}</p>
             {modality.introParagraphs.map((paragraph) => (
-              <p key={paragraph} className="text-base leading-relaxed text-muted-foreground">
+              <p key={paragraph} className="text-lg leading-relaxed text-muted-foreground">
                 {paragraph}
               </p>
             ))}

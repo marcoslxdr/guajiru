@@ -68,8 +68,8 @@ export default async function ContatoPage() {
         <div className="overflow-hidden rounded-2xl border border-border">
           <iframe
             title="Mapa Extremoz RN"
-            src={`https://www.openstreetmap.org/export/embed.html?bbox=${lng - 0.006}%2C${lat - 0.006}%2C${lng + 0.006}%2C${lat + 0.006}&layer=mapnik&marker=${lat}%2C${lng}`}
-            className="h-80 w-full"
+            src={`https://maps.google.com/maps?q=${lat},${lng}&z=15&output=embed`}
+            className="h-[26rem] w-full"
             loading="lazy"
           />
         </div>

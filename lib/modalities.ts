@@ -111,11 +111,6 @@ export const modalityFallbacks: Modality[] = [
         caption: "Formação e competição nacional em Foz do Iguaçu",
       },
       {
-        src: "/eventos/basquete/copa-3x3-jhonata-fonseca-2025/01.jpg",
-        alt: "Jogo da Copa 3x3 Jhonata Fonseca",
-        caption: "Copa 3x3 Jhonata Fonseca: vice Sub-18 em 2025",
-      },
-      {
         src: "/modalidades/basquete/eventos/3x3-2024.jpg",
         alt: "Campeonato Guajiru 3x3 2024",
         caption: "Campeonato Guajiru 3x3 — maio de 2024",
@@ -241,13 +236,7 @@ export const modalityFallbacks: Modality[] = [
       src: "/modalidades/lutas/42-medalhas.svg",
       alt: "Equipe Guajiru e Família Caverna com as 42 medalhas do jiu-jítsu",
     },
-    gallery: [
-      {
-        src: "/modalidades/lutas/42-medalhas.svg",
-        alt: "Atletas do Guajiru e da Família Caverna exibindo medalhas",
-        caption: "42 medalhas em dezembro de 2026: 17 ouros, 13 pratas e 12 bronzes",
-      },
-    ],
+    gallery: [],
     accent: "secondary",
     keywords: ["lutas Extremoz", "jiu-jítsu Guajiru", "jiu-jítsu Extremoz RN"],
     location: null,

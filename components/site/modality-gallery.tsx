@@ -9,7 +9,7 @@ export function ModalityGallery({ images }: { images: ModalityImage[] }) {
         <figure
           key={image.src + index}
           data-reveal
-          className={`group flex flex-col overflow-hidden rounded-3xl border border-border bg-surface shadow-[0_18px_44px_-30px_rgba(26,26,26,0.35)] ${index === 0 && images.length > 2 ? "sm:col-span-2" : ""} ${images.length === 1 ? "sm:col-span-2 lg:col-span-3" : ""}`}
+          className={`group flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-surface shadow-[0_18px_44px_-30px_rgba(26,26,26,0.35)] ${index === 0 && images.length > 2 ? "sm:col-span-2" : ""} ${images.length === 1 ? "sm:col-span-2 lg:col-span-3" : ""}`}
         >
           <div className={`relative overflow-hidden ${images.length === 1 ? "aspect-[16/8]" : "aspect-[4/3]"}`}>
             <Image src={image.src} alt={image.alt} fill sizes="(max-width: 768px) 100vw, 640px"

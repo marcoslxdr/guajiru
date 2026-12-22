@@ -129,7 +129,7 @@ export function DocumentCard({ document }: { document: TransparencyDocument }) {
             </h4>
           </div>
 
-          <dl className="grid gap-1 text-xs text-muted-foreground sm:grid-cols-2">
+          <dl className="grid gap-1.5 text-sm text-muted-foreground sm:grid-cols-2">
             <div>
               <dt className="inline font-semibold text-foreground">Publicado: </dt>
               <dd className="inline">

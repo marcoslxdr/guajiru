@@ -176,9 +176,9 @@ export function DocumentList({ documents }: { documents: TransparencyDocument[] 
                   <h3 className="font-display text-3xl leading-tight text-foreground">
                     {meta.sectionTitle}
                   </h3>
-                  <p className="text-sm text-muted-foreground">{meta.description}</p>
+                  <p className="text-base text-muted-foreground">{meta.description}</p>
                 </div>
-                <ul className="grid gap-3">
+                <ul className="grid gap-4 lg:grid-cols-2">
                   {docs.map((doc) => (
                     <li key={doc.id}>
                       <DocumentCard document={doc} />
