@@ -19,8 +19,8 @@ export const staticPosts: Post[] = [
     updated_at: "2026-12-24T23:22:00.000Z",
     body: [
       "O que nos une vai além do esporte.",
-      "Neste Natal, celebramos a comunidade, o respeito e a identidade que carregamos no peito desde a nossa fundação, a 1 de março de 2024. Que o espírito deste esporte traga paz, união e novas conquistas dentro e fora das quadras.",
-      "Feliz Natal! 🎄✨",
+      "Neste Natal, celebramos a comunidade, o respeito e a identidade que carregamos no peito desde a nossa fundação, a 1 de março de 2024. Que o espírito desta data traga paz, união e novas conquistas dentro e fora das competições.",
+      "Feliz Natal! 🎄✨👼🏻",
       "Clube Desportivo Guajiru",
     ].join("\n\n"),
   },
