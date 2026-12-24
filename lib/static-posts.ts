@@ -9,6 +9,22 @@ import type { Post } from "./supabase/types";
  */
 export const staticPosts: Post[] = [
   {
+    id: "static-natal-2026",
+    title: "Feliz Natal: o que nos une vai além do esporte",
+    slug: "feliz-natal-2026",
+    published_at: "2026-12-24T23:13:28.000Z",
+    category: "notícia",
+    cover_image_url: "/logo-colorida.png",
+    status: "published",
+    updated_at: "2026-12-24T23:22:00.000Z",
+    body: [
+      "O que nos une vai além do esporte.",
+      "Neste Natal, celebramos a comunidade, o respeito e a identidade que carregamos no peito desde a nossa fundação, a 1 de março de 2024. Que o espírito deste esporte traga paz, união e novas conquistas dentro e fora das quadras.",
+      "Feliz Natal! 🎄✨",
+      "Clube Desportivo Guajiru",
+    ].join("\n\n"),
+  },
+  {
     id: "static-remo-temporada-2027",
     title: "Remo do Guajiru rumo à temporada 2027",
     slug: "remo-rumo-a-temporada-2027",
